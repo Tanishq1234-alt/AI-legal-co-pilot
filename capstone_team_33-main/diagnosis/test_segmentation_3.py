@@ -1,0 +1,26 @@
+import re
+
+with open("data/Corpus-TXT/00782839aac5f3edc5ddeaf9642d454b.txt", "r") as f:
+    text = f.read()
+
+pattern = re.compile(
+    r'\s+(?='
+    r'(?:Section|SECTION|Article|ARTICLE)\s+(?:\d+(?:\.\d+)?|[IVXLC]+)\b'
+    r'|(?:\d+(?:\.\d+)?\.?)\s+[A-Z]'
+    r'|(?:\([a-z]{1,3}\))\s+[A-Z]'
+    r'|(?:[IVXLC]+\.)\s+[A-Z]'
+    r')'
+)
+
+segments = pattern.split(text)
+
+valid_segments = []
+for s in segments:
+    s = s.strip()
+    if len(s) > 50:
+        valid_segments.append(s)
+
+print(f"Number of segments: {len(valid_segments)}")
+for i, s in enumerate(valid_segments[:5]):
+    print(f"\n--- Segment {i+1} ({len(s)} chars) ---")
+    print(s[:200] + "...")

@@ -1,0 +1,156 @@
+{
+  "seed": 42,
+  "total_selected": 30,
+  "clauses": [
+    {
+      "clause_id": "C0026",
+      "contract_id": "0859334b76224ff82c1312ae7b2b5da1",
+      "category": "Exclusions from Confidentiality (Carve-Outs)"
+    },
+    {
+      "clause_id": "C0639",
+      "contract_id": "da6a4e9e5efb25bf1c0caacc891678a7",
+      "category": "Definition of Confidential Information"
+    },
+    {
+      "clause_id": "C0755",
+      "contract_id": "f4dac00c09a763dfb4acd109e1731690",
+      "category": "Permitted Use (Purpose)"
+    },
+    {
+      "clause_id": "C0175",
+      "contract_id": "33223e925bb4c8b95a2e9d71bd406c2d",
+      "category": "Governing Law & Jurisdiction"
+    },
+    {
+      "clause_id": "C0283",
+      "contract_id": "5e8ed1b309f6e268d9de11adc29def6f",
+      "category": "Governing Law & Jurisdiction"
+    },
+    {
+      "clause_id": "C0435",
+      "contract_id": "96e343b9123175bd6625537e27275ee0",
+      "category": "Handling of Affiliates"
+    },
+    {
+      "clause_id": "C0214",
+      "contract_id": "43568120ee0987b6dc67d4cf0f5b4802",
+      "category": "Return or Destruction of Information"
+    },
+    {
+      "clause_id": "C0265",
+      "contract_id": "5be1ea607c7763ae42c61e9fc0fa2ec1",
+      "category": "Permitted Use (Purpose)"
+    },
+    {
+      "clause_id": "C0739",
+      "contract_id": "f22b2621219fa5721dd79d71196bae22",
+      "category": "Return or Destruction of Information"
+    },
+    {
+      "clause_id": "C0230",
+      "contract_id": "435fb4cdacfab964d3f243d3002a903b",
+      "category": "Policy: Unrecognized Clauses"
+    },
+    {
+      "clause_id": "C0769",
+      "contract_id": "f7874fb1b1650af90316fe514bbbccd3",
+      "category": "Handling of Affiliates"
+    },
+    {
+      "clause_id": "C0591",
+      "contract_id": "d022d8bf8c1c63e1e018ce081404b552",
+      "category": "Exclusions from Confidentiality (Carve-Outs)"
+    },
+    {
+      "clause_id": "C0406",
+      "contract_id": "7d0609e79512805f21a1c96ed751dd56",
+      "category": "Term of Confidentiality (Duration)"
+    },
+    {
+      "clause_id": "C0680",
+      "contract_id": "e472889a99ad47b452af0b812684d2a5",
+      "category": "Policy: Unrecognized Clauses"
+    },
+    {
+      "clause_id": "C0740",
+      "contract_id": "f22b2621219fa5721dd79d71196bae22",
+      "category": "Governing Law & Jurisdiction"
+    },
+    {
+      "clause_id": "C0698",
+      "contract_id": "e9b2c9a0186676cb78d90d4453ebe499",
+      "category": "Governing Law & Jurisdiction"
+    },
+    {
+      "clause_id": "C0509",
+      "contract_id": "a4ceaa00f2078f5350e3b11ea4108ac9",
+      "category": "Exclusions from Confidentiality (Carve-Outs)"
+    },
+    {
+      "clause_id": "C0432",
+      "contract_id": "96e343b9123175bd6625537e27275ee0",
+      "category": "Term of Confidentiality (Duration)"
+    },
+    {
+      "clause_id": "C0180",
+      "contract_id": "369515a9d77c4ae3f5ae876a051abf25",
+      "category": "Permitted Use (Purpose)"
+    },
+    {
+      "clause_id": "C0395",
+      "contract_id": "7aaea789c153895efa4dc2cdb239bf7c",
+      "category": "Term of Confidentiality (Duration)"
+    },
+    {
+      "clause_id": "C0452",
+      "contract_id": "9c05001246961d7ebcaa6e1758c808e6",
+      "category": "Permitted Use (Purpose)"
+    },
+    {
+      "clause_id": "C0714",
+      "contract_id": "ed628279ee4b76e83bacb17d0af2b28f",
+      "category": "Definition of Confidential Information"
+    },
+    {
+      "clause_id": "C0628",
+      "contract_id": "d6f15390ac99f5de8ef919d8df8e5412",
+      "category": "Policy: Unrecognized Clauses"
+    },
+    {
+      "clause_id": "C0723",
+      "contract_id": "ed628279ee4b76e83bacb17d0af2b28f",
+      "category": "Policy: Unrecognized Clauses"
+    },
+    {
+      "clause_id": "C0520",
+      "contract_id": "ad8867327f8202a3e4175eb9bf93970b",
+      "category": "Term of Confidentiality (Duration)"
+    },
+    {
+      "clause_id": "C0101",
+      "contract_id": "2385feca03476ca2bf9acca525a12a60",
+      "category": "Return or Destruction of Information"
+    },
+    {
+      "clause_id": "C0035",
+      "contract_id": "08dca3b236c9f5b6b03b3e546e4daeda",
+      "category": "Exclusions from Confidentiality (Carve-Outs)"
+    },
+    {
+      "clause_id": "C0678",
+      "contract_id": "e472889a99ad47b452af0b812684d2a5",
+      "category": "Handling of Affiliates"
+    },
+    {
+      "clause_id": "C0312",
+      "contract_id": "6211e890a4e0b485e2aea5650bbcc8c1",
+      "category": "Definition of Confidential Information"
+    },
+    {
+      "clause_id": "C0419",
+      "contract_id": "95370d54d5db8e7251c009be1a7b2f24",
+      "category": "Definition of Confidential Information"
+    }
+  ]
+}

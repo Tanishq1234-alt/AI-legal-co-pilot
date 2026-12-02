@@ -1,0 +1,527 @@
+=== 1. RISK_KEYWORD_MAP ===
+  'confidential': ['Definition of Confidential Information']
+  'marking': ['Definition of Confidential Information']
+  'marked': ['Definition of Confidential Information']
+  'oral': ['Definition of Confidential Information']
+  'verbal': ['Definition of Confidential Information']
+  'derived': ['Definition of Confidential Information']
+  'commercially reasonable': ['Definition of Confidential Information']
+  'reasonable efforts': ['Definition of Confidential Information']
+  'reasonable care': ['Definition of Confidential Information']
+  'standard of care': ['Definition of Confidential Information']
+  'best efforts': ['Definition of Confidential Information']
+  'term': ['Term of Confidentiality (Duration)']
+  'duration': ['Term of Confidentiality (Duration)']
+  'trade secret': ['Term of Confidentiality (Duration)']
+  'expire': ['Term of Confidentiality (Duration)']
+  'expiry': ['Term of Confidentiality (Duration)']
+  'carve-out': ['Term of Confidentiality (Duration)']
+  'perpetual': ['Term of Confidentiality (Duration)']
+  'governing law': ['Governing Law & Jurisdiction']
+  'jurisdiction': ['Governing Law & Jurisdiction']
+  'delaware': ['Governing Law & Jurisdiction']
+  'new york': ['Governing Law & Jurisdiction']
+  'foreign law': ['Governing Law & Jurisdiction']
+  'venue': ['Governing Law & Jurisdiction']
+  'return': ['Return or Destruction of Information']
+  'destroy': ['Return or Destruction of Information']
+  'destruction': ['Return or Destruction of Information']
+  'certification': ['Return or Destruction of Information']
+  'certif': ['Return or Destruction of Information']
+  'retention': ['Return or Destruction of Information']
+  'exclusion': ['Exclusions from Confidentiality (Carve-Outs)']
+  'carve': ['Exclusions from Confidentiality (Carve-Outs)']
+  'residual': ['Exclusions from Confidentiality (Carve-Outs)']
+  'unaided memory': ['Exclusions from Confidentiality (Carve-Outs)']
+  'whistleblower': ['Exclusions from Confidentiality (Carve-Outs)']
+  'sec': ['Exclusions from Confidentiality (Carve-Outs)']
+  'independent develop': ['Exclusions from Confidentiality (Carve-Outs)']
+  'use': ['Permitted Use (Purpose)']
+  'purpose': ['Permitted Use (Purpose)']
+  'solely': ['Permitted Use (Purpose)']
+  'competitive': ['Permitted Use (Purpose)']
+  'affiliate': ['Handling of Affiliates']
+  'subsidiary': ['Handling of Affiliates']
+  'announcement': ['Policy: Unrecognized Clauses']
+  'public statement': ['Policy: Unrecognized Clauses']
+  'press release': ['Policy: Unrecognized Clauses']
+  'publicity': ['Policy: Unrecognized Clauses']
+  'non-announcement': ['Policy: Unrecognized Clauses']
+
+=== 5. Chroma Retrieval Database Distribution ===
+Total entries in DB: 3112
+  Term of Confidentiality (Duration): 304 (9.8%)
+  Definition of Confidential Information: 289 (9.3%)
+  Governing Law & Jurisdiction: 286 (9.2%)
+  Permitted Use (Purpose): 282 (9.1%)
+  Return or Destruction of Information: 281 (9.0%)
+  Exclusions from Confidentiality (Carve-Outs): 258 (8.3%)
+  Handling of Affiliates: 202 (6.5%)
+  Standard Boilerplate: 194 (6.2%)
+  Compelled Disclosure: 188 (6.0%)
+  Injunctive Relief: 180 (5.8%)
+  Non-Solicitation: 151 (4.9%)
+  Standstill: 119 (3.8%)
+  Non-Competition: 34 (1.1%)
+  Disclaimer: 19 (0.6%)
+  Equitable Relief: 18 (0.6%)
+  No Obligation to Proceed: 17 (0.5%)
+  Compliance with Securities Laws: 15 (0.5%)
+  Attorneys' Fees: 15 (0.5%)
+  Indemnification: 12 (0.4%)
+  Residuals: 10 (0.3%)
+  Dispute Resolution: 9 (0.3%)
+  Export Controls: 8 (0.3%)
+  No License: 7 (0.2%)
+  Maintaining Privileges: 6 (0.2%)
+  Waiver of Jury Trial: 5 (0.2%)
+  Warranty Disclaimer: 5 (0.2%)
+  Non-Disclosure of Discussions: 5 (0.2%)
+  Inventions: 5 (0.2%)
+  Insider Trading: 5 (0.2%)
+  Non-Disparagement: 4 (0.1%)
+  No Grant of Rights: 4 (0.1%)
+  No Representations or Warranties: 4 (0.1%)
+  Severance: 4 (0.1%)
+  IP Assignment: 4 (0.1%)
+  Remedies: 3 (0.1%)
+  Publicity: 3 (0.1%)
+  Non-Circumvention: 3 (0.1%)
+  Independent Development: 3 (0.1%)
+  Securities Laws: 3 (0.1%)
+  No Contact: 2 (0.1%)
+  Legally Required Disclosure: 2 (0.1%)
+  Non-solicitation: 2 (0.1%)
+  Conflict Waiver: 2 (0.1%)
+  Material Non-Public Information: 2 (0.1%)
+  No License / Independent Development: 2 (0.1%)
+  Attorney-Client Privilege: 2 (0.1%)
+  Intellectual Property Ownership: 2 (0.1%)
+  Invention Assignment: 2 (0.1%)
+  Conflict of Interest Waiver: 1 (0.0%)
+  SEC/Regulatory Disclosure: 1 (0.0%)
+  Independent Development / No Obligation: 1 (0.0%)
+  Non-Solicitation and Liquidated Damages: 1 (0.0%)
+  Antitrust Compliance: 1 (0.0%)
+  Corporate Opportunity: 1 (0.0%)
+  Gaming Regulations: 1 (0.0%)
+  Non-Publicity: 1 (0.0%)
+  Publicity/Non-Disclosure of Discussions: 1 (0.0%)
+  No License Granted: 1 (0.0%)
+  No Representations: 1 (0.0%)
+  Ownership of Intellectual Property Rights: 1 (0.0%)
+  Financing Restrictions: 1 (0.0%)
+  Independent Activities: 1 (0.0%)
+  Exclusivity: 1 (0.0%)
+  Oral Disclosure Follow-up: 1 (0.0%)
+  Equitable Relief / Fee Shifting: 1 (0.0%)
+  Clean Room Integration: 1 (0.0%)
+  Export Compliance: 1 (0.0%)
+  Customer Data Privacy: 1 (0.0%)
+  Damages Limitation: 1 (0.0%)
+  Alliance Agreement Integration: 1 (0.0%)
+  Liability Limitation: 1 (0.0%)
+  Banking/Securities Compliance: 1 (0.0%)
+  No Representation: 1 (0.0%)
+  Attorney's Fees: 1 (0.0%)
+  Derivative Works Restriction: 1 (0.0%)
+  Non-Circumvention/Reverse Engineering: 1 (0.0%)
+  Clean Team / Restricted Access: 1 (0.0%)
+  Warranty & Indemnity: 1 (0.0%)
+  Residuals / Memory: 1 (0.0%)
+  No Representation of Accuracy: 1 (0.0%)
+  No Further Obligations: 1 (0.0%)
+  No Implied License / No Obligation to Proceed: 1 (0.0%)
+  Disclaimer / No License: 1 (0.0%)
+  Securities Law: 1 (0.0%)
+  Limitation of Liability: 1 (0.0%)
+  No Obligation to Negotiate: 1 (0.0%)
+  Pre-Existing Agreements: 1 (0.0%)
+  Residuals / Competition: 1 (0.0%)
+  No Commitment: 1 (0.0%)
+  Non-solicitation/Non-circumvention: 1 (0.0%)
+  Audit/Removal Rights: 1 (0.0%)
+  Privilege/Common Interest: 1 (0.0%)
+  Non-Private Equity Affiliates: 1 (0.0%)
+  Tax Structure Disclosure: 1 (0.0%)
+  Contact Restrictions: 1 (0.0%)
+  Standstill and Exclusivity: 1 (0.0%)
+  One-Way Disclosure: 1 (0.0%)
+  No Warranty/License: 1 (0.0%)
+  Fall-Away / Termination: 1 (0.0%)
+  Securities Compliance: 1 (0.0%)
+  Clean Team Protocols: 1 (0.0%)
+  Data Site Provision: 1 (0.0%)
+  warranty_indemnity: 1 (0.0%)
+  Non-Solicitation / Non-Hire: 1 (0.0%)
+  Non-Compete / Reverse Engineering: 1 (0.0%)
+  Existing Relationship: 1 (0.0%)
+  consolidation: 1 (0.0%)
+  Tax Treatment Carve-out: 1 (0.0%)
+  Carve-outs / Permitted Activity: 1 (0.0%)
+  Anti-Clubbing: 1 (0.0%)
+  Click-Through Supremacy: 1 (0.0%)
+  Non-License: 1 (0.0%)
+  Specific Performance: 1 (0.0%)
+  Accounting of Profits: 1 (0.0%)
+  Tolling Provision: 1 (0.0%)
+  Exclusion of Warranties: 1 (0.0%)
+  Standstill & Non-Solicit: 1 (0.0%)
+  Injunctive Relief & Fee Shifting: 1 (0.0%)
+  Non-Disclosure of Existence of Negotiations: 1 (0.0%)
+  No Representations by Company: 1 (0.0%)
+  Subpoena or Court Order: 1 (0.0%)
+  Prohibition on Insider Trading: 1 (0.0%)
+  Liability for Inadvertent Use: 1 (0.0%)
+  Warranty: 1 (0.0%)
+  United States Government Regulations: 1 (0.0%)
+  Broker Relationship: 1 (0.0%)
+  Damages: 1 (0.0%)
+  Mutual Release: 1 (0.0%)
+  Clean Room / Highly Confidential: 1 (0.0%)
+  Securities Law Compliance: 1 (0.0%)
+  Common Interest / Privilege: 1 (0.0%)
+  Cleansing Disclosure: 1 (0.0%)
+  Jury Trial Waiver: 1 (0.0%)
+  No Inquiry / Non-Solicitation: 1 (0.0%)
+  Liability Disclaimers: 1 (0.0%)
+  Business Opportunities: 1 (0.0%)
+  Intellectual Property: 1 (0.0%)
+  Damages for Breach: 1 (0.0%)
+  residuals: 1 (0.0%)
+  Corporate Opportunity Waiver: 1 (0.0%)
+  Most Favored Nation (MFN): 1 (0.0%)
+  Passive Investments: 1 (0.0%)
+  No Rights/Non-Use: 1 (0.0%)
+  Evergreen Carve-Out: 1 (0.0%)
+  Liquidated Damages/Remedies: 1 (0.0%)
+  Injunctive Relief & Remedies: 1 (0.0%)
+  Specific Competitor Restriction: 1 (0.0%)
+  Non-Public Information: 1 (0.0%)
+  Information Security: 1 (0.0%)
+  Equity Forfeiture: 1 (0.0%)
+  Consideration/Payment: 1 (0.0%)
+  Unauthorized Use Notification: 1 (0.0%)
+  Lesser Restrictions/Blue-Penciling: 1 (0.0%)
+  Developments: 1 (0.0%)
+  legal_privilege: 1 (0.0%)
+  insider_trading: 1 (0.0%)
+  Non-Partnering / Exclusive Financing: 1 (0.0%)
+  Insider Trading / Securities Laws: 1 (0.0%)
+  Regulatory Disclosure Restrictions: 1 (0.0%)
+  Required Disclosure: 1 (0.0%)
+  Reverse Engineering: 1 (0.0%)
+  third_party_beneficiary: 1 (0.0%)
+  patent_restriction: 1 (0.0%)
+  No Warranty / As-Is: 1 (0.0%)
+  Employment Terms: 1 (0.0%)
+  Tax Compliance: 1 (0.0%)
+  Clawback / Forfeiture: 1 (0.0%)
+  Non-Reverse Engineering: 1 (0.0%)
+  Work Product: 1 (0.0%)
+  Non-Circumvent: 1 (0.0%)
+  Change in Control: 1 (0.0%)
+  Mandatory Arbitration: 1 (0.0%)
+  Clawback Provision: 1 (0.0%)
+  Resignation Clause: 1 (0.0%)
+  Prior Inventions: 1 (0.0%)
+  Clean Team / Advisor Only: 1 (0.0%)
+  Publicity/SEC: 1 (0.0%)
+  Antitrust/Competitor Data: 1 (0.0%)
+
+=== 4. Average Segment Length by Category ===
+By Predicted Category:
+  Definition of Confidential Information: avg 15700.7 chars, min 6153, max 31118 (count: 409)
+  Exclusions from Confidentiality (Carve-Outs): avg 18880.3 chars, min 8705, max 24752 (count: 60)
+  Governing Law & Jurisdiction: avg 24837.3 chars, min 23221, max 30225 (count: 13)
+  Handling of Affiliates: avg 18687.0 chars, min 15415, max 22255 (count: 43)
+  Non-Competition: avg 36926.0 chars, min 36926, max 36926 (count: 6)
+  Non-Solicitation: avg 2069.0 chars, min 2069, max 2069 (count: 6)
+  Permitted Use (Purpose): avg 13143.0 chars, min 13143, max 13143 (count: 6)
+  Required Disclosure: avg 17197.0 chars, min 17197, max 17197 (count: 9)
+  Return or Destruction of Information: avg 31190.0 chars, min 31190, max 31190 (count: 9)
+  Standard Boilerplate: avg 26818.0 chars, min 26818, max 26818 (count: 10)
+  Term of Confidentiality (Duration): avg 15483.9 chars, min 7413, max 25344 (count: 49)
+  Warranty Disclaimer: avg 21506.0 chars, min 21506, max 21506 (count: 2)
+
+By True Category:
+  Definition of Confidential Information: avg 16139.0 chars, min 2069, max 36926 (count: 63)
+  Exclusions from Confidentiality (Carve-Outs): avg 16104.1 chars, min 6153, max 31190 (count: 60)
+  Governing Law & Jurisdiction: avg 15700.0 chars, min 6153, max 31190 (count: 29)
+  Handling of Affiliates: avg 17208.0 chars, min 6743, max 31190 (count: 52)
+  Non-Competition: avg 8543.5 chars, min 2069, max 15018 (count: 2)
+  Non-Solicitation: avg 20403.0 chars, min 6743, max 31190 (count: 27)
+  Permitted Use (Purpose): avg 16102.1 chars, min 2069, max 31190 (count: 66)
+  Policy: Unrecognized Clauses: avg 17705.8 chars, min 2069, max 36926 (count: 168)
+  Return or Destruction of Information: avg 16303.2 chars, min 6153, max 31190 (count: 45)
+  Standard Boilerplate: avg 17590.7 chars, min 6153, max 30225 (count: 41)
+  Term of Confidentiality (Duration): avg 16025.5 chars, min 2069, max 31190 (count: 69)
+
+=== 3. Classification Granularity (Clause vs Document) ===
+  Overall average segment length: 16879.5 characters
+  Overall median segment length: 16007.0 characters
+  Max segment length: 36926 characters
+  Min segment length: 2069 characters
+  Analysis: If avg is 500-2000 chars, it's operating on clause level. If >10k, it's operating on document level.
+
+=== 2. Top Retrieved Neighbors for 20 Misclassified Clauses ===
+
+--- Example 1 ---
+True Label: Handling of Affiliates
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 28610 chars
+Text Snippet: EX-99.D.3 9 d70867dex99d3.htm CONFIDENTIALITY AGREEMENT Exhibit (d)(3) April 2, 2015 PERSONAL AND CONFIDENTIAL Alan S. Korman Vice President, General ...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3478)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3808)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_RF_01. Risk Level: CRITICAL....
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3820)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+
+--- Example 2 ---
+True Label: Exclusions from Confidentiality (Carve-Outs)
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 13111 chars
+Text Snippet: EXHIBIT 5 NON-DISCLOSURE FORM MICROSOFT CORPORATION NON-DISCLOSURE AGREEMENT This Non-Disclosure Agreement (the “Agreement”) is made and entered into ...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3563)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3607)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3616)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_RF_01. Risk Level: CRITICAL....
+
+--- Example 3 ---
+True Label: Permitted Use (Purpose)
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 13883 chars
+Text Snippet: EX-99.(D)(3)(I) 9 dex99d3i.htm CONFIDENTIALITY AGREEMENT, DATED MARCH 15, 2007 Exhibit (d)(3)(i) LOGO March 15, 2007 Mr. Thomas Hook President and CEO...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3711)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3823)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3844)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+
+--- Example 4 ---
+True Label: Governing Law & Jurisdiction
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 6153 chars
+Text Snippet: EX-99.(D)(12) 18 f68556ex99-d12.txt (D)(12) 1 EXHIBIT (d)(12) August 1, 1991 CNDA#18694 CORPORATE NON- DISCLOSURE AGREEMENT This Agreement is entered ...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Term of Confidentiality (Duration) (Dist: 0.2767)
+  Neighbor snippet: Clause Type: Term of Confidentiality (Duration). Playbook Match: TERM_RF_01. Risk Level: MEDIUM. Ana...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.2883)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_101. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.2911)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+
+--- Example 5 ---
+True Label: Standard Boilerplate
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 9801 chars
+Text Snippet: 28 Annex E NDA NON-DISCLOSURE AGREEMENT This NON-DISCLOSURE AGREEMENT (“Agreement”) made and entered into this 3 day of July 2005, by and between Comm...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3463)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_RF_02. Risk Level: HIGH. Ana...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3480)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3524)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_101. Risk Level: LOW. An...
+
+--- Example 6 ---
+True Label: Policy: Unrecognized Clauses
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 11206 chars
+Text Snippet: EX-99.D.4 13 w01967iexv99wdw4.htm EXHIBIT (D)(4) DATAKEY, INC. MUTUAL NONDISCLOSURE AGREEMENT EFFECTIVE DATE: August 3, 2004 PARTIES: SafeNet, Inc (th...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3175)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_RF_01. Risk Level: CRITICAL....
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3351)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_101. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3563)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+
+--- Example 7 ---
+True Label: Policy: Unrecognized Clauses
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 8266 chars
+Text Snippet: EXHIBIT B: MICROSOFT CORPORATION NON-DISCLOSURE AGREEMENT LOGO Non-Disclosure Agreement This Non-Disclosure Agreement (“agreement”) is between the par...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3884)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 2: Exclusions from Confidentiality (Carve-Outs) (Dist: 0.4070)
+  Neighbor snippet: Clause Type: Exclusions from Confidentiality (Carve-Outs). Playbook Match: EXCL_101. Risk Level: LOW...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.4072)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+
+--- Example 8 ---
+True Label: Policy: Unrecognized Clauses
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 19144 chars
+Text Snippet: EX-99.(E)(10) 3 d473134dex99e10.htm CONFIDENTIALITY AGREEMENT Exhibit(e)(10) December 17, 2012 Allergan, Inc. 2525 Dupont Drive Irvine, CA 92612-1599 ...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3190)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3266)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3533)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+
+--- Example 9 ---
+True Label: Policy: Unrecognized Clauses
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 8622 chars
+Text Snippet: EX-99.(D)(3)(B) 15 dex99d3b.htm CONFIDENTIALITY AGREEMENT Exhibit (d)(3)(B) CONFIDENTIALITY AGREEMENT (Mutual) This Mutual Confidentiality Agreement (...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3455)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_101. Risk Level: HIGH. A...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3569)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3592)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_101. Risk Level: LOW. An...
+
+--- Example 10 ---
+True Label: Policy: Unrecognized Clauses
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 20857 chars
+Text Snippet: EX-99.(D)(10) 9 dex99d10.htm CONFIDENTIALITY AGREEMENT Exhibit (d)(10) CONFIDENTIALITY AGREEMENT In connection with the consideration of a possible ne...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Handling of Affiliates (Dist: 0.3918)
+  Neighbor snippet: Clause Type: Handling of Affiliates. Playbook Match: AFFL_101. Risk Level: LOW. Analysis: The contra...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.4031)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.4063)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+
+--- Example 11 ---
+True Label: Term of Confidentiality (Duration)
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 14227 chars
+Text Snippet: EX-10.2 7 dex102.htm CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT EXHIBIT 10.2 CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT In connection with a possi...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3041)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 2: Exclusions from Confidentiality (Carve-Outs) (Dist: 0.3297)
+  Neighbor snippet: Clause Type: Exclusions from Confidentiality (Carve-Outs). Playbook Match: EXCL_101. Risk Level: LOW...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3421)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+
+--- Example 12 ---
+True Label: Exclusions from Confidentiality (Carve-Outs)
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 11389 chars
+Text Snippet: EXHIBIT B CONFIDENTIALITY AGREEMENT This CONFIDENTIALITY AGREEMENT (this “Agreement”), effective as of the date set forth last below, is made by and b...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3561)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3607)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3835)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+
+--- Example 13 ---
+True Label: Term of Confidentiality (Duration)
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 16894 chars
+Text Snippet: EX-99.(E)(2) 2 dex99e2.htm CONFIDENTIALITY AGREEMENT BETWEEN THE COMPANY AND BTMU, DATED JULY 2, 2008 Exhibit (e)(2) CONFIDENTIALITY AGREEMENT July 2,...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3889)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_RF_01. Risk Level: CRITICAL....
+  Neighbor 2: Term of Confidentiality (Duration) (Dist: 0.3914)
+  Neighbor snippet: Clause Type: Term of Confidentiality (Duration). Playbook Match: TERM_RF_01. Risk Level: MEDIUM. Ana...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3977)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_101. Risk Level: LOW. An...
+
+--- Example 14 ---
+True Label: Handling of Affiliates
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 13883 chars
+Text Snippet: EX-99.(D)(3)(I) 9 dex99d3i.htm CONFIDENTIALITY AGREEMENT, DATED MARCH 15, 2007 Exhibit (d)(3)(i) LOGO March 15, 2007 Mr. Thomas Hook President and CEO...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3711)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3823)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3844)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+
+--- Example 15 ---
+True Label: Term of Confidentiality (Duration)
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 13883 chars
+Text Snippet: EX-99.(D)(3)(I) 9 dex99d3i.htm CONFIDENTIALITY AGREEMENT, DATED MARCH 15, 2007 Exhibit (d)(3)(i) LOGO March 15, 2007 Mr. Thomas Hook President and CEO...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3711)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3823)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3844)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+
+--- Example 16 ---
+True Label: Permitted Use (Purpose)
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 19144 chars
+Text Snippet: EX-99.(E)(10) 3 d473134dex99e10.htm CONFIDENTIALITY AGREEMENT Exhibit(e)(10) December 17, 2012 Allergan, Inc. 2525 Dupont Drive Irvine, CA 92612-1599 ...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3190)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3266)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3533)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+
+--- Example 17 ---
+True Label: Governing Law & Jurisdiction
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 11206 chars
+Text Snippet: EX-99.D.4 13 w01967iexv99wdw4.htm EXHIBIT (D)(4) DATAKEY, INC. MUTUAL NONDISCLOSURE AGREEMENT EFFECTIVE DATE: August 3, 2004 PARTIES: SafeNet, Inc (th...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3175)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_RF_01. Risk Level: CRITICAL....
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3351)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_101. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3563)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+
+--- Example 18 ---
+True Label: Handling of Affiliates
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 9801 chars
+Text Snippet: 28 Annex E NDA NON-DISCLOSURE AGREEMENT This NON-DISCLOSURE AGREEMENT (“Agreement”) made and entered into this 3 day of July 2005, by and between Comm...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3463)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_RF_02. Risk Level: HIGH. Ana...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3480)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3524)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_101. Risk Level: LOW. An...
+
+--- Example 19 ---
+True Label: Governing Law & Jurisdiction
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 13444 chars
+Text Snippet: EX-99.(D)(5) 19 dex99d5.htm CONFIDENTIALITY AGREEMENT Exhibit (d)(5) HTE, Inc. 149 South Ridgewood Avenue, Suite 550 Daytona Beach, FL 32114 September...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Exclusions from Confidentiality (Carve-Outs) (Dist: 0.4187)
+  Neighbor snippet: Clause Type: Exclusions from Confidentiality (Carve-Outs). Playbook Match: EXCL_100. Risk Level: LOW...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.4200)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.4243)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_RF_01. Risk Level: CRITICAL....
+
+--- Example 20 ---
+True Label: Handling of Affiliates
+Keyword Output: Permitted Use (Purpose)
+Segment Length: 8622 chars
+Text Snippet: EX-99.(D)(3)(B) 15 dex99d3b.htm CONFIDENTIALITY AGREEMENT Exhibit (d)(3)(B) CONFIDENTIALITY AGREEMENT (Mutual) This Mutual Confidentiality Agreement (...
+Top 3 Retrieved Neighbors:
+  Neighbor 1: Definition of Confidential Information (Dist: 0.3455)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_101. Risk Level: HIGH. A...
+  Neighbor 2: Definition of Confidential Information (Dist: 0.3569)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_100. Risk Level: LOW. An...
+  Neighbor 3: Definition of Confidential Information (Dist: 0.3592)
+  Neighbor snippet: Clause Type: Definition of Confidential Information. Playbook Match: CI_DEF_101. Risk Level: LOW. An...

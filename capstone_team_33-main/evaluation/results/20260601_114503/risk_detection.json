@@ -1,0 +1,586 @@
+{
+  "four_class": {
+    "accuracy": 0.15756035578144853,
+    "precision_macro": 0.25485157284959264,
+    "recall_macro": 0.24805260341004665,
+    "f1_macro": 0.12075197550976098,
+    "classification_report": {
+      "LOW": {
+        "precision": 0.3181818181818182,
+        "recall": 0.01818181818181818,
+        "f1-score": 0.0343980343980344,
+        "support": 385.0
+      },
+      "MEDIUM": {
+        "precision": 0.039603960396039604,
+        "recall": 0.13793103448275862,
+        "f1-score": 0.06153846153846154,
+        "support": 29.0
+      },
+      "HIGH": {
+        "precision": 0.5128205128205128,
+        "recall": 0.08,
+        "f1-score": 0.1384083044982699,
+        "support": 250.0
+      },
+      "CRITICAL": {
+        "precision": 0.1488,
+        "recall": 0.7560975609756098,
+        "f1-score": 0.24866310160427807,
+        "support": 123.0
+      },
+      "accuracy": 0.15756035578144853,
+      "macro avg": {
+        "precision": 0.25485157284959264,
+        "recall": 0.24805260341004665,
+        "f1-score": 0.12075197550976098,
+        "support": 787.0
+      },
+      "weighted avg": {
+        "precision": 0.34327324403635745,
+        "recall": 0.15756035578144853,
+        "f1-score": 0.10192566232497116,
+        "support": 787.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        7,
+        30,
+        15,
+        333
+      ],
+      [
+        3,
+        4,
+        2,
+        20
+      ],
+      [
+        7,
+        44,
+        20,
+        179
+      ],
+      [
+        5,
+        23,
+        2,
+        93
+      ]
+    ],
+    "labels": [
+      "LOW",
+      "MEDIUM",
+      "HIGH",
+      "CRITICAL"
+    ]
+  },
+  "binary": {
+    "accuracy": 0.42947903430749684,
+    "precision_macro": 0.4002473307865609,
+    "recall_macro": 0.4472419732939607,
+    "f1_macro": 0.36544681065026063,
+    "classification_report": {
+      "SAFE": {
+        "precision": 0.35772357723577236,
+        "recall": 0.10628019323671498,
+        "f1-score": 0.16387337057728119,
+        "support": 414.0
+      },
+      "RISKY": {
+        "precision": 0.4427710843373494,
+        "recall": 0.7882037533512064,
+        "f1-score": 0.5670202507232401,
+        "support": 373.0
+      },
+      "accuracy": 0.42947903430749684,
+      "macro avg": {
+        "precision": 0.4002473307865609,
+        "recall": 0.4472419732939607,
+        "f1-score": 0.36544681065026063,
+        "support": 787.0
+      },
+      "weighted avg": {
+        "precision": 0.39803198911491877,
+        "recall": 0.42947903430749684,
+        "f1-score": 0.3549455259704739,
+        "support": 787.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        44,
+        370
+      ],
+      [
+        79,
+        294
+      ]
+    ],
+    "labels": [
+      "SAFE",
+      "RISKY"
+    ]
+  },
+  "total_clauses_evaluated": 787,
+  "num_contracts": 74,
+  "ground_truth_distribution": {
+    "LOW": 385,
+    "HIGH": 250,
+    "CRITICAL": 123,
+    "MEDIUM": 29
+  },
+  "prediction_distribution": {
+    "CRITICAL": 625,
+    "HIGH": 39,
+    "MEDIUM": 101,
+    "LOW": 22
+  },
+  "per_contract_results": [
+    {
+      "contract_id": "031470434423a8c40105a4b404ced88b",
+      "num_clauses": 12,
+      "correct": 4,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "contract_id": "084e6947bd0c4e5e287e6fa0a71b53bf",
+      "num_clauses": 11,
+      "correct": 2,
+      "accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "0859334b76224ff82c1312ae7b2b5da1",
+      "num_clauses": 10,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "08dca3b236c9f5b6b03b3e546e4daeda",
+      "num_clauses": 17,
+      "correct": 1,
+      "accuracy": 0.058823529411764705
+    },
+    {
+      "contract_id": "0a42e159b33ed521c4157d8babfaf3c1",
+      "num_clauses": 10,
+      "correct": 4,
+      "accuracy": 0.4
+    },
+    {
+      "contract_id": "12bfa941d21dca1f147cca6423c4e80a",
+      "num_clauses": 12,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "130c8ecc159401fc5c83d56200848a29",
+      "num_clauses": 11,
+      "correct": 2,
+      "accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "22a9ca6c51304892ecda7c2a7c247d45",
+      "num_clauses": 12,
+      "correct": 1,
+      "accuracy": 0.08333333333333333
+    },
+    {
+      "contract_id": "2385feca03476ca2bf9acca525a12a60",
+      "num_clauses": 7,
+      "correct": 1,
+      "accuracy": 0.14285714285714285
+    },
+    {
+      "contract_id": "25572e291f5db140343e873745a39561",
+      "num_clauses": 10,
+      "correct": 2,
+      "accuracy": 0.2
+    },
+    {
+      "contract_id": "2880b467de68b29fae439ce40c07a82a",
+      "num_clauses": 11,
+      "correct": 2,
+      "accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "2a5570f9e3da19693485209ccba614e7",
+      "num_clauses": 11,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "2b5702dbae143d75275161125a65cf81",
+      "num_clauses": 11,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "2b72f7fc2e04f6f08a77d4162e3be3eb",
+      "num_clauses": 11,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "2bf3498214fb0e9a3e83622600210881",
+      "num_clauses": 12,
+      "correct": 5,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "contract_id": "33223e925bb4c8b95a2e9d71bd406c2d",
+      "num_clauses": 10,
+      "correct": 4,
+      "accuracy": 0.4
+    },
+    {
+      "contract_id": "369515a9d77c4ae3f5ae876a051abf25",
+      "num_clauses": 10,
+      "correct": 3,
+      "accuracy": 0.3
+    },
+    {
+      "contract_id": "3bb48ca7f08b32a2253232c5f825bee7",
+      "num_clauses": 9,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "41a5c23ade4478c4c34200f2088da140",
+      "num_clauses": 12,
+      "correct": 2,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "43568120ee0987b6dc67d4cf0f5b4802",
+      "num_clauses": 11,
+      "correct": 4,
+      "accuracy": 0.36363636363636365
+    },
+    {
+      "contract_id": "435fb4cdacfab964d3f243d3002a903b",
+      "num_clauses": 10,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "5180f107324abcab9d9ff81aee2db8d3",
+      "num_clauses": 10,
+      "correct": 2,
+      "accuracy": 0.2
+    },
+    {
+      "contract_id": "53c8f90cfb5fb49177c9cb160e53f17b",
+      "num_clauses": 12,
+      "correct": 1,
+      "accuracy": 0.08333333333333333
+    },
+    {
+      "contract_id": "5a67c4370c9b6da69651a2f80c7b7f8d",
+      "num_clauses": 10,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "5be1ea607c7763ae42c61e9fc0fa2ec1",
+      "num_clauses": 13,
+      "correct": 2,
+      "accuracy": 0.15384615384615385
+    },
+    {
+      "contract_id": "5e8ed1b309f6e268d9de11adc29def6f",
+      "num_clauses": 13,
+      "correct": 3,
+      "accuracy": 0.23076923076923078
+    },
+    {
+      "contract_id": "5f2b220f4f74e073b05e2e27aa9dec6e",
+      "num_clauses": 8,
+      "correct": 3,
+      "accuracy": 0.375
+    },
+    {
+      "contract_id": "5f542bf5a9d00298d7743fd2acbcbfd5",
+      "num_clauses": 15,
+      "correct": 2,
+      "accuracy": 0.13333333333333333
+    },
+    {
+      "contract_id": "6211e890a4e0b485e2aea5650bbcc8c1",
+      "num_clauses": 10,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "64abe3bf110e45ead01aad142e549a45",
+      "num_clauses": 12,
+      "correct": 2,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "681252beafbf669feb208e4ccff38764",
+      "num_clauses": 9,
+      "correct": 1,
+      "accuracy": 0.1111111111111111
+    },
+    {
+      "contract_id": "7104ac1e62f026d1659baf8edb59cef2",
+      "num_clauses": 10,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "715f780df436bd9bf4cd8d0883087bf5",
+      "num_clauses": 8,
+      "correct": 2,
+      "accuracy": 0.25
+    },
+    {
+      "contract_id": "72426f719218c2a13bc8691caf566f5c",
+      "num_clauses": 10,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "72e7636fdccbfe8eea79c281f2e7a060",
+      "num_clauses": 11,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "7aaea789c153895efa4dc2cdb239bf7c",
+      "num_clauses": 15,
+      "correct": 1,
+      "accuracy": 0.06666666666666667
+    },
+    {
+      "contract_id": "7d0609e79512805f21a1c96ed751dd56",
+      "num_clauses": 12,
+      "correct": 5,
+      "accuracy": 0.4166666666666667
+    },
+    {
+      "contract_id": "9436bf2d6f219936711abf8357a054aa",
+      "num_clauses": 10,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "95370d54d5db8e7251c009be1a7b2f24",
+      "num_clauses": 10,
+      "correct": 2,
+      "accuracy": 0.2
+    },
+    {
+      "contract_id": "96e343b9123175bd6625537e27275ee0",
+      "num_clauses": 11,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "99dcd3ce09b66f2e227179775677cca5",
+      "num_clauses": 11,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "9c05001246961d7ebcaa6e1758c808e6",
+      "num_clauses": 9,
+      "correct": 1,
+      "accuracy": 0.1111111111111111
+    },
+    {
+      "contract_id": "9d285b6ebdabec6eddf87be1a6a6beda",
+      "num_clauses": 12,
+      "correct": 3,
+      "accuracy": 0.25
+    },
+    {
+      "contract_id": "9d70181e77cf74279fb6712c569da104",
+      "num_clauses": 12,
+      "correct": 1,
+      "accuracy": 0.08333333333333333
+    },
+    {
+      "contract_id": "a1c8a16acba29200a9bf1caeccfaac90",
+      "num_clauses": 12,
+      "correct": 2,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "a4460113a76297d8670fa741a1cb2c46",
+      "num_clauses": 11,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "a4ceaa00f2078f5350e3b11ea4108ac9",
+      "num_clauses": 12,
+      "correct": 2,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "ad8867327f8202a3e4175eb9bf93970b",
+      "num_clauses": 10,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "af7e0fefad62fc589c126cd4cd44dbf3",
+      "num_clauses": 10,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "b8cf042cf13ce2173e797cd66337312e",
+      "num_clauses": 12,
+      "correct": 3,
+      "accuracy": 0.25
+    },
+    {
+      "contract_id": "b970c7aa92ceff20f116a49c87cbfda0",
+      "num_clauses": 8,
+      "correct": 2,
+      "accuracy": 0.25
+    },
+    {
+      "contract_id": "ba91f088d45bf7314d395f06632193b0",
+      "num_clauses": 12,
+      "correct": 1,
+      "accuracy": 0.08333333333333333
+    },
+    {
+      "contract_id": "c7871f8e79dca4e051a17b51a411dc98",
+      "num_clauses": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "cce6a9643be4abacd213753c964ff747",
+      "num_clauses": 11,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "d022d8bf8c1c63e1e018ce081404b552",
+      "num_clauses": 11,
+      "correct": 3,
+      "accuracy": 0.2727272727272727
+    },
+    {
+      "contract_id": "d1c8c8d7aa29dfe5534ba84e1c57a60b",
+      "num_clauses": 10,
+      "correct": 2,
+      "accuracy": 0.2
+    },
+    {
+      "contract_id": "d4566b17b742d10442e98756b95a2730",
+      "num_clauses": 11,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "d6f15390ac99f5de8ef919d8df8e5412",
+      "num_clauses": 10,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "da530a36ab5feb39180e93a73618facd",
+      "num_clauses": 9,
+      "correct": 1,
+      "accuracy": 0.1111111111111111
+    },
+    {
+      "contract_id": "da6a4e9e5efb25bf1c0caacc891678a7",
+      "num_clauses": 9,
+      "correct": 4,
+      "accuracy": 0.4444444444444444
+    },
+    {
+      "contract_id": "def3a7beaafe33a4cac8bf9e5bcd3273",
+      "num_clauses": 12,
+      "correct": 2,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "e22152ac3ddc7cd28500eb43f77c022a",
+      "num_clauses": 12,
+      "correct": 1,
+      "accuracy": 0.08333333333333333
+    },
+    {
+      "contract_id": "e472889a99ad47b452af0b812684d2a5",
+      "num_clauses": 9,
+      "correct": 1,
+      "accuracy": 0.1111111111111111
+    },
+    {
+      "contract_id": "e90afd0c36ad8ce86d62ef0cbe75cde3",
+      "num_clauses": 12,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "e9b2c9a0186676cb78d90d4453ebe499",
+      "num_clauses": 11,
+      "correct": 3,
+      "accuracy": 0.2727272727272727
+    },
+    {
+      "contract_id": "eb5eb1e0ff77ed33061c4e44b6a2cfc9",
+      "num_clauses": 10,
+      "correct": 3,
+      "accuracy": 0.3
+    },
+    {
+      "contract_id": "ed628279ee4b76e83bacb17d0af2b28f",
+      "num_clauses": 11,
+      "correct": 2,
+      "accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "f1ba8bc31a7fd820dc8b7dde3267f2e3",
+      "num_clauses": 9,
+      "correct": 3,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "contract_id": "f22b2621219fa5721dd79d71196bae22",
+      "num_clauses": 9,
+      "correct": 2,
+      "accuracy": 0.2222222222222222
+    },
+    {
+      "contract_id": "f4c39490e63ee60b91f354c6b00a413b",
+      "num_clauses": 11,
+      "correct": 2,
+      "accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "f4dac00c09a763dfb4acd109e1731690",
+      "num_clauses": 9,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "f7874fb1b1650af90316fe514bbbccd3",
+      "num_clauses": 11,
+      "correct": 2,
+      "accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "f8cd75f1f7cd340f6cdaefcad8480fce",
+      "num_clauses": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "f9b58bc2953d789ffbd98878be20199d",
+      "num_clauses": 8,
+      "correct": 0,
+      "accuracy": 0.0
+    }
+  ]
+}

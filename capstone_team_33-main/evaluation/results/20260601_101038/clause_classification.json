@@ -1,0 +1,850 @@
+{
+  "accuracy": 0.13595933926302414,
+  "precision_macro": 0.09462752216687598,
+  "recall_macro": 0.0844058947069111,
+  "f1_macro": 0.0629827260736331,
+  "classification_report": {
+    "Definition of Confidential Information": {
+      "precision": 0.10757946210268948,
+      "recall": 0.5789473684210527,
+      "f1-score": 0.18144329896907213,
+      "support": 76
+    },
+    "Exclusions from Confidentiality (Carve-Outs)": {
+      "precision": 0.08333333333333333,
+      "recall": 0.06944444444444445,
+      "f1-score": 0.07575757575757575,
+      "support": 72
+    },
+    "Governing Law & Jurisdiction": {
+      "precision": 0.15384615384615385,
+      "recall": 0.02857142857142857,
+      "f1-score": 0.048192771084337345,
+      "support": 70
+    },
+    "Handling of Affiliates": {
+      "precision": 0.11627906976744186,
+      "recall": 0.08620689655172414,
+      "f1-score": 0.09900990099009901,
+      "support": 58
+    },
+    "Non-Competition": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2
+    },
+    "Non-Solicitation": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 30
+    },
+    "Permitted Use (Purpose)": {
+      "precision": 0.16666666666666666,
+      "recall": 0.013888888888888888,
+      "f1-score": 0.02564102564102564,
+      "support": 72
+    },
+    "Policy: Unrecognized Clauses": {
+      "precision": 0.24848484848484848,
+      "recall": 0.19617224880382775,
+      "f1-score": 0.2192513368983957,
+      "support": 209
+    },
+    "Required Disclosure": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0
+    },
+    "Return or Destruction of Information": {
+      "precision": 0.1111111111111111,
+      "recall": 0.0136986301369863,
+      "f1-score": 0.024390243902439025,
+      "support": 73
+    },
+    "Standard Boilerplate": {
+      "precision": 0.1,
+      "recall": 0.021739130434782608,
+      "f1-score": 0.03571428571428571,
+      "support": 46
+    },
+    "Term of Confidentiality (Duration)": {
+      "precision": 0.14285714285714285,
+      "recall": 0.08860759493670886,
+      "f1-score": 0.109375,
+      "support": 79
+    },
+    "Warranty Disclaimer": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0
+    }
+  },
+  "confusion_matrix": [
+    [
+      44,
+      5,
+      1,
+      4,
+      1,
+      1,
+      1,
+      13,
+      0,
+      1,
+      1,
+      4,
+      0
+    ],
+    [
+      44,
+      5,
+      1,
+      3,
+      0,
+      0,
+      0,
+      12,
+      1,
+      1,
+      1,
+      4,
+      0
+    ],
+    [
+      18,
+      1,
+      2,
+      2,
+      0,
+      0,
+      0,
+      41,
+      1,
+      1,
+      0,
+      4,
+      0
+    ],
+    [
+      33,
+      6,
+      1,
+      5,
+      0,
+      0,
+      0,
+      6,
+      1,
+      1,
+      1,
+      4,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      18,
+      3,
+      1,
+      1,
+      0,
+      0,
+      1,
+      3,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      42,
+      7,
+      1,
+      5,
+      0,
+      1,
+      1,
+      6,
+      1,
+      1,
+      1,
+      6,
+      0
+    ],
+    [
+      104,
+      20,
+      4,
+      13,
+      5,
+      2,
+      1,
+      41,
+      3,
+      1,
+      3,
+      11,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      31,
+      5,
+      0,
+      1,
+      0,
+      0,
+      1,
+      28,
+      0,
+      1,
+      1,
+      5,
+      0
+    ],
+    [
+      29,
+      2,
+      1,
+      4,
+      0,
+      0,
+      0,
+      5,
+      1,
+      0,
+      1,
+      3,
+      0
+    ],
+    [
+      45,
+      6,
+      1,
+      5,
+      0,
+      1,
+      1,
+      10,
+      0,
+      1,
+      1,
+      7,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "labels": [
+    "Definition of Confidential Information",
+    "Exclusions from Confidentiality (Carve-Outs)",
+    "Governing Law & Jurisdiction",
+    "Handling of Affiliates",
+    "Non-Competition",
+    "Non-Solicitation",
+    "Permitted Use (Purpose)",
+    "Policy: Unrecognized Clauses",
+    "Required Disclosure",
+    "Return or Destruction of Information",
+    "Standard Boilerplate",
+    "Term of Confidentiality (Duration)",
+    "Warranty Disclaimer"
+  ],
+  "total_clauses_evaluated": 787,
+  "total_aligned": 622,
+  "alignment_rate": 0.7903430749682337,
+  "num_contracts": 74,
+  "per_contract_results": [
+    {
+      "contract_id": "031470434423a8c40105a4b404ced88b",
+      "num_clauses": 12,
+      "num_aligned": 9,
+      "correct": 2,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "084e6947bd0c4e5e287e6fa0a71b53bf",
+      "num_clauses": 11,
+      "num_aligned": 2,
+      "correct": 3,
+      "accuracy": 0.2727272727272727
+    },
+    {
+      "contract_id": "0859334b76224ff82c1312ae7b2b5da1",
+      "num_clauses": 10,
+      "num_aligned": 9,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "08dca3b236c9f5b6b03b3e546e4daeda",
+      "num_clauses": 17,
+      "num_aligned": 13,
+      "correct": 2,
+      "accuracy": 0.11764705882352941
+    },
+    {
+      "contract_id": "0a42e159b33ed521c4157d8babfaf3c1",
+      "num_clauses": 10,
+      "num_aligned": 8,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "12bfa941d21dca1f147cca6423c4e80a",
+      "num_clauses": 12,
+      "num_aligned": 6,
+      "correct": 3,
+      "accuracy": 0.25
+    },
+    {
+      "contract_id": "130c8ecc159401fc5c83d56200848a29",
+      "num_clauses": 11,
+      "num_aligned": 8,
+      "correct": 2,
+      "accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "22a9ca6c51304892ecda7c2a7c247d45",
+      "num_clauses": 12,
+      "num_aligned": 12,
+      "correct": 1,
+      "accuracy": 0.08333333333333333
+    },
+    {
+      "contract_id": "2385feca03476ca2bf9acca525a12a60",
+      "num_clauses": 7,
+      "num_aligned": 6,
+      "correct": 1,
+      "accuracy": 0.14285714285714285
+    },
+    {
+      "contract_id": "25572e291f5db140343e873745a39561",
+      "num_clauses": 10,
+      "num_aligned": 8,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "2880b467de68b29fae439ce40c07a82a",
+      "num_clauses": 11,
+      "num_aligned": 8,
+      "correct": 2,
+      "accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "2a5570f9e3da19693485209ccba614e7",
+      "num_clauses": 11,
+      "num_aligned": 10,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "2b5702dbae143d75275161125a65cf81",
+      "num_clauses": 11,
+      "num_aligned": 11,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "2b72f7fc2e04f6f08a77d4162e3be3eb",
+      "num_clauses": 11,
+      "num_aligned": 3,
+      "correct": 3,
+      "accuracy": 0.2727272727272727
+    },
+    {
+      "contract_id": "2bf3498214fb0e9a3e83622600210881",
+      "num_clauses": 12,
+      "num_aligned": 11,
+      "correct": 1,
+      "accuracy": 0.08333333333333333
+    },
+    {
+      "contract_id": "33223e925bb4c8b95a2e9d71bd406c2d",
+      "num_clauses": 10,
+      "num_aligned": 9,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "369515a9d77c4ae3f5ae876a051abf25",
+      "num_clauses": 10,
+      "num_aligned": 8,
+      "correct": 2,
+      "accuracy": 0.2
+    },
+    {
+      "contract_id": "3bb48ca7f08b32a2253232c5f825bee7",
+      "num_clauses": 9,
+      "num_aligned": 7,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "41a5c23ade4478c4c34200f2088da140",
+      "num_clauses": 12,
+      "num_aligned": 8,
+      "correct": 2,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "43568120ee0987b6dc67d4cf0f5b4802",
+      "num_clauses": 11,
+      "num_aligned": 11,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "435fb4cdacfab964d3f243d3002a903b",
+      "num_clauses": 10,
+      "num_aligned": 9,
+      "correct": 2,
+      "accuracy": 0.2
+    },
+    {
+      "contract_id": "5180f107324abcab9d9ff81aee2db8d3",
+      "num_clauses": 10,
+      "num_aligned": 9,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "53c8f90cfb5fb49177c9cb160e53f17b",
+      "num_clauses": 12,
+      "num_aligned": 12,
+      "correct": 1,
+      "accuracy": 0.08333333333333333
+    },
+    {
+      "contract_id": "5a67c4370c9b6da69651a2f80c7b7f8d",
+      "num_clauses": 10,
+      "num_aligned": 10,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "5be1ea607c7763ae42c61e9fc0fa2ec1",
+      "num_clauses": 13,
+      "num_aligned": 12,
+      "correct": 1,
+      "accuracy": 0.07692307692307693
+    },
+    {
+      "contract_id": "5e8ed1b309f6e268d9de11adc29def6f",
+      "num_clauses": 13,
+      "num_aligned": 6,
+      "correct": 5,
+      "accuracy": 0.38461538461538464
+    },
+    {
+      "contract_id": "5f2b220f4f74e073b05e2e27aa9dec6e",
+      "num_clauses": 8,
+      "num_aligned": 8,
+      "correct": 1,
+      "accuracy": 0.125
+    },
+    {
+      "contract_id": "5f542bf5a9d00298d7743fd2acbcbfd5",
+      "num_clauses": 15,
+      "num_aligned": 14,
+      "correct": 1,
+      "accuracy": 0.06666666666666667
+    },
+    {
+      "contract_id": "6211e890a4e0b485e2aea5650bbcc8c1",
+      "num_clauses": 10,
+      "num_aligned": 8,
+      "correct": 2,
+      "accuracy": 0.2
+    },
+    {
+      "contract_id": "64abe3bf110e45ead01aad142e549a45",
+      "num_clauses": 12,
+      "num_aligned": 10,
+      "correct": 2,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "681252beafbf669feb208e4ccff38764",
+      "num_clauses": 9,
+      "num_aligned": 7,
+      "correct": 1,
+      "accuracy": 0.1111111111111111
+    },
+    {
+      "contract_id": "7104ac1e62f026d1659baf8edb59cef2",
+      "num_clauses": 10,
+      "num_aligned": 7,
+      "correct": 2,
+      "accuracy": 0.2
+    },
+    {
+      "contract_id": "715f780df436bd9bf4cd8d0883087bf5",
+      "num_clauses": 8,
+      "num_aligned": 7,
+      "correct": 1,
+      "accuracy": 0.125
+    },
+    {
+      "contract_id": "72426f719218c2a13bc8691caf566f5c",
+      "num_clauses": 10,
+      "num_aligned": 6,
+      "correct": 2,
+      "accuracy": 0.2
+    },
+    {
+      "contract_id": "72e7636fdccbfe8eea79c281f2e7a060",
+      "num_clauses": 11,
+      "num_aligned": 10,
+      "correct": 2,
+      "accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "7aaea789c153895efa4dc2cdb239bf7c",
+      "num_clauses": 15,
+      "num_aligned": 14,
+      "correct": 1,
+      "accuracy": 0.06666666666666667
+    },
+    {
+      "contract_id": "7d0609e79512805f21a1c96ed751dd56",
+      "num_clauses": 12,
+      "num_aligned": 11,
+      "correct": 1,
+      "accuracy": 0.08333333333333333
+    },
+    {
+      "contract_id": "9436bf2d6f219936711abf8357a054aa",
+      "num_clauses": 10,
+      "num_aligned": 9,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "95370d54d5db8e7251c009be1a7b2f24",
+      "num_clauses": 10,
+      "num_aligned": 6,
+      "correct": 2,
+      "accuracy": 0.2
+    },
+    {
+      "contract_id": "96e343b9123175bd6625537e27275ee0",
+      "num_clauses": 11,
+      "num_aligned": 11,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "99dcd3ce09b66f2e227179775677cca5",
+      "num_clauses": 11,
+      "num_aligned": 6,
+      "correct": 4,
+      "accuracy": 0.36363636363636365
+    },
+    {
+      "contract_id": "9c05001246961d7ebcaa6e1758c808e6",
+      "num_clauses": 9,
+      "num_aligned": 6,
+      "correct": 1,
+      "accuracy": 0.1111111111111111
+    },
+    {
+      "contract_id": "9d285b6ebdabec6eddf87be1a6a6beda",
+      "num_clauses": 12,
+      "num_aligned": 9,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "9d70181e77cf74279fb6712c569da104",
+      "num_clauses": 12,
+      "num_aligned": 9,
+      "correct": 2,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "a1c8a16acba29200a9bf1caeccfaac90",
+      "num_clauses": 12,
+      "num_aligned": 8,
+      "correct": 2,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "a4460113a76297d8670fa741a1cb2c46",
+      "num_clauses": 11,
+      "num_aligned": 8,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "a4ceaa00f2078f5350e3b11ea4108ac9",
+      "num_clauses": 12,
+      "num_aligned": 6,
+      "correct": 3,
+      "accuracy": 0.25
+    },
+    {
+      "contract_id": "ad8867327f8202a3e4175eb9bf93970b",
+      "num_clauses": 10,
+      "num_aligned": 9,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "af7e0fefad62fc589c126cd4cd44dbf3",
+      "num_clauses": 10,
+      "num_aligned": 10,
+      "correct": 1,
+      "accuracy": 0.1
+    },
+    {
+      "contract_id": "b8cf042cf13ce2173e797cd66337312e",
+      "num_clauses": 12,
+      "num_aligned": 10,
+      "correct": 2,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "b970c7aa92ceff20f116a49c87cbfda0",
+      "num_clauses": 8,
+      "num_aligned": 6,
+      "correct": 2,
+      "accuracy": 0.25
+    },
+    {
+      "contract_id": "ba91f088d45bf7314d395f06632193b0",
+      "num_clauses": 12,
+      "num_aligned": 11,
+      "correct": 1,
+      "accuracy": 0.08333333333333333
+    },
+    {
+      "contract_id": "c7871f8e79dca4e051a17b51a411dc98",
+      "num_clauses": 6,
+      "num_aligned": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "cce6a9643be4abacd213753c964ff747",
+      "num_clauses": 11,
+      "num_aligned": 9,
+      "correct": 2,
+      "accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "d022d8bf8c1c63e1e018ce081404b552",
+      "num_clauses": 11,
+      "num_aligned": 10,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "d1c8c8d7aa29dfe5534ba84e1c57a60b",
+      "num_clauses": 10,
+      "num_aligned": 7,
+      "correct": 2,
+      "accuracy": 0.2
+    },
+    {
+      "contract_id": "d4566b17b742d10442e98756b95a2730",
+      "num_clauses": 11,
+      "num_aligned": 8,
+      "correct": 2,
+      "accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "d6f15390ac99f5de8ef919d8df8e5412",
+      "num_clauses": 10,
+      "num_aligned": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "da530a36ab5feb39180e93a73618facd",
+      "num_clauses": 9,
+      "num_aligned": 6,
+      "correct": 1,
+      "accuracy": 0.1111111111111111
+    },
+    {
+      "contract_id": "da6a4e9e5efb25bf1c0caacc891678a7",
+      "num_clauses": 9,
+      "num_aligned": 8,
+      "correct": 1,
+      "accuracy": 0.1111111111111111
+    },
+    {
+      "contract_id": "def3a7beaafe33a4cac8bf9e5bcd3273",
+      "num_clauses": 12,
+      "num_aligned": 9,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "e22152ac3ddc7cd28500eb43f77c022a",
+      "num_clauses": 12,
+      "num_aligned": 11,
+      "correct": 1,
+      "accuracy": 0.08333333333333333
+    },
+    {
+      "contract_id": "e472889a99ad47b452af0b812684d2a5",
+      "num_clauses": 9,
+      "num_aligned": 8,
+      "correct": 1,
+      "accuracy": 0.1111111111111111
+    },
+    {
+      "contract_id": "e90afd0c36ad8ce86d62ef0cbe75cde3",
+      "num_clauses": 12,
+      "num_aligned": 9,
+      "correct": 2,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "e9b2c9a0186676cb78d90d4453ebe499",
+      "num_clauses": 11,
+      "num_aligned": 10,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "eb5eb1e0ff77ed33061c4e44b6a2cfc9",
+      "num_clauses": 10,
+      "num_aligned": 6,
+      "correct": 2,
+      "accuracy": 0.2
+    },
+    {
+      "contract_id": "ed628279ee4b76e83bacb17d0af2b28f",
+      "num_clauses": 11,
+      "num_aligned": 9,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "f1ba8bc31a7fd820dc8b7dde3267f2e3",
+      "num_clauses": 9,
+      "num_aligned": 6,
+      "correct": 1,
+      "accuracy": 0.1111111111111111
+    },
+    {
+      "contract_id": "f22b2621219fa5721dd79d71196bae22",
+      "num_clauses": 9,
+      "num_aligned": 7,
+      "correct": 1,
+      "accuracy": 0.1111111111111111
+    },
+    {
+      "contract_id": "f4c39490e63ee60b91f354c6b00a413b",
+      "num_clauses": 11,
+      "num_aligned": 8,
+      "correct": 3,
+      "accuracy": 0.2727272727272727
+    },
+    {
+      "contract_id": "f4dac00c09a763dfb4acd109e1731690",
+      "num_clauses": 9,
+      "num_aligned": 8,
+      "correct": 1,
+      "accuracy": 0.1111111111111111
+    },
+    {
+      "contract_id": "f7874fb1b1650af90316fe514bbbccd3",
+      "num_clauses": 11,
+      "num_aligned": 8,
+      "correct": 1,
+      "accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "f8cd75f1f7cd340f6cdaefcad8480fce",
+      "num_clauses": 6,
+      "num_aligned": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "contract_id": "f9b58bc2953d789ffbd98878be20199d",
+      "num_clauses": 8,
+      "num_aligned": 6,
+      "correct": 1,
+      "accuracy": 0.125
+    }
+  ],
+  "ground_truth_distribution": {
+    "Definition of Confidential Information": 76,
+    "Permitted Use (Purpose)": 72,
+    "Exclusions from Confidentiality (Carve-Outs)": 72,
+    "Term of Confidentiality (Duration)": 79,
+    "Return or Destruction of Information": 73,
+    "Governing Law & Jurisdiction": 70,
+    "Handling of Affiliates": 58,
+    "Policy: Unrecognized Clauses": 209,
+    "Non-Solicitation": 30,
+    "Standard Boilerplate": 46,
+    "Non-Competition": 2
+  },
+  "prediction_distribution": {
+    "Handling of Affiliates": 43,
+    "Policy: Unrecognized Clauses": 165,
+    "Warranty Disclaimer": 2,
+    "Exclusions from Confidentiality (Carve-Outs)": 60,
+    "Definition of Confidential Information": 409,
+    "Term of Confidentiality (Duration)": 49,
+    "Governing Law & Jurisdiction": 13,
+    "Return or Destruction of Information": 9,
+    "Permitted Use (Purpose)": 6,
+    "Non-Competition": 6,
+    "Standard Boilerplate": 10,
+    "Required Disclosure": 9,
+    "Non-Solicitation": 6
+  }
+}

@@ -1,0 +1,1649 @@
+{
+  "aggregate_metrics": {
+    "recall@5_mean": 0.0,
+    "recall@5_std": 0.0,
+    "precision@5_mean": 0.0,
+    "precision@5_std": 0.0,
+    "recall@10_mean": 0.0,
+    "recall@10_std": 0.0,
+    "precision@10_mean": 0.0,
+    "precision@10_std": 0.0,
+    "mrr_mean": 0.0,
+    "mrr_std": 0.0,
+    "ndcg_mean": 0.0,
+    "ndcg_std": 0.0
+  },
+  "category_breakdown": {
+    "duration": {
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "confidentiality": {
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "governing_law": {
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "return_destruction": {
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "exclusions": {
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "use": {
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "affiliates": {
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "unrecognized": {
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    }
+  },
+  "risk_level_breakdown": {
+    "CRITICAL": {
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "HIGH": {
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "LOW": {
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    },
+    "MEDIUM": {
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0
+    }
+  },
+  "num_queries": 30,
+  "per_query_results": [
+    {
+      "query_id": "RQ_01",
+      "category": "duration",
+      "risk_level": "CRITICAL",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "c2204c05cbc3275ba19203517e6631d0",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.3354707360267639
+        },
+        {
+          "contract_id": "c557a82607165bb8d077767555e9ecfd",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_101",
+          "risk_level": "LOW",
+          "distance": 0.3422178030014038
+        },
+        {
+          "contract_id": "1b851a77e5a24dcf064e29959d49e583",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.359205961227417
+        },
+        {
+          "contract_id": "80b10762496b1fbcf86f729528d30fed",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.36385828256607056
+        },
+        {
+          "contract_id": "04bf0791804e8487c91ab84eaa47a335",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.3747689723968506
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_02",
+      "category": "confidentiality",
+      "risk_level": "CRITICAL",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "4dc4b987edb6feaa621d8a69077f1805",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.36744409799575806
+        },
+        {
+          "contract_id": "4b7c1756f55d051372f14e12a631c837",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.4001971483230591
+        },
+        {
+          "contract_id": "02663ab1234ba5aec4cf370839a28eff",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_101",
+          "risk_level": "LOW",
+          "distance": 0.41134142875671387
+        },
+        {
+          "contract_id": "c2149cc784d2d783c2de0c7b2f02a12f",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.4200649857521057
+        },
+        {
+          "contract_id": "8cd7e22efa54a11421d1291c5e7fa8f7",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.4232928156852722
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_03",
+      "category": "confidentiality",
+      "risk_level": "HIGH",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "c557a82607165bb8d077767555e9ecfd",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_101",
+          "risk_level": "LOW",
+          "distance": 0.39384692907333374
+        },
+        {
+          "contract_id": "fe7e3cb97ff65f119e5d5f2f2e5690bd",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_RF_02",
+          "risk_level": "HIGH",
+          "distance": 0.40611422061920166
+        },
+        {
+          "contract_id": "c752e2d7cdedb69cccfead03d040a93b",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.4121805429458618
+        },
+        {
+          "contract_id": "b6323928675ffdb3a92be0a3fc863f59",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.41424769163131714
+        },
+        {
+          "contract_id": "266929af5f5b1ddb4018f2633cb96e24",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.4155898094177246
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_04",
+      "category": "governing_law",
+      "risk_level": "CRITICAL",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "c2204c05cbc3275ba19203517e6631d0",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_RF_02",
+          "risk_level": "HIGH",
+          "distance": 0.4096250534057617
+        },
+        {
+          "contract_id": "db004ff0a64417b9987241241b209c69",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_100",
+          "risk_level": "LOW",
+          "distance": 0.43347424268722534
+        },
+        {
+          "contract_id": "a379d8a70e3f5c317078e4cb92bec8f0",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_101",
+          "risk_level": "LOW",
+          "distance": 0.4525303244590759
+        },
+        {
+          "contract_id": "ab46a92eef527dbae20fc09b2741c804",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_101",
+          "risk_level": "LOW",
+          "distance": 0.4644196033477783
+        },
+        {
+          "contract_id": "66520c735c79ca61b3e399c3ce4ea290",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_100",
+          "risk_level": "LOW",
+          "distance": 0.47064417600631714
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_05",
+      "category": "return_destruction",
+      "risk_level": "CRITICAL",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "1bff75467e9f1585cf9913482d578d74",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.5215449333190918
+        },
+        {
+          "contract_id": "b443bb48b9961da261c46fad8d9e84b0",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.523184597492218
+        },
+        {
+          "contract_id": "05947711a24a5b7ce401911d31e19c91",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.5269558429718018
+        },
+        {
+          "contract_id": "2b6c4aec04d54e5209ce1a38d854f9a5",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.54378342628479
+        },
+        {
+          "contract_id": "4dca42c1cd7e821ce47a4733959b06d3",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_02",
+          "risk_level": "HIGH",
+          "distance": 0.5451940298080444
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_06",
+      "category": "return_destruction",
+      "risk_level": "CRITICAL",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "3504e06a49433c1456720513186da1bd",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.423403799533844
+        },
+        {
+          "contract_id": "a936f23f68928e47d1a2372391080b3a",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.44732338190078735
+        },
+        {
+          "contract_id": "247166e0245431dcf97ee884f1f07e35",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.4473685026168823
+        },
+        {
+          "contract_id": "db004ff0a64417b9987241241b209c69",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.45163673162460327
+        },
+        {
+          "contract_id": "d35669c46ad4b8d30e5f09b4eb94d889",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.45898348093032837
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_07",
+      "category": "exclusions",
+      "risk_level": "CRITICAL",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "00e2813f8f2f4b6d83ee26a38d4a53b3",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.4236449599266052
+        },
+        {
+          "contract_id": "4a05b046f5a848bfea0341f47d88e8e9",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.4323806166648865
+        },
+        {
+          "contract_id": "b5da72ae56119942c9c52c49d35d1bda",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.45668739080429077
+        },
+        {
+          "contract_id": "ab46a92eef527dbae20fc09b2741c804",
+          "clause_type": "Residuals",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.4623139500617981
+        },
+        {
+          "contract_id": "7ee46791374659e1fa47c692df3f0c8a",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.4808853268623352
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_08",
+      "category": "duration",
+      "risk_level": "HIGH",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "80b10762496b1fbcf86f729528d30fed",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.3837559223175049
+        },
+        {
+          "contract_id": "c557a82607165bb8d077767555e9ecfd",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_01",
+          "risk_level": "MEDIUM",
+          "distance": 0.387073814868927
+        },
+        {
+          "contract_id": "8cd7e22efa54a11421d1291c5e7fa8f7",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_01",
+          "risk_level": "MEDIUM",
+          "distance": 0.3880012631416321
+        },
+        {
+          "contract_id": "29296372f4a9b095ae40f70fd5de3728",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_02",
+          "risk_level": "HIGH",
+          "distance": 0.3926088213920593
+        },
+        {
+          "contract_id": "ddc38fe2a658d2c4ea119bf21242eefb",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_100",
+          "risk_level": "LOW",
+          "distance": 0.39965975284576416
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_09",
+      "category": "use",
+      "risk_level": "CRITICAL",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "29296372f4a9b095ae40f70fd5de3728",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.293060302734375
+        },
+        {
+          "contract_id": "b6323928675ffdb3a92be0a3fc863f59",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.29712194204330444
+        },
+        {
+          "contract_id": "ca0b075430f1d0f830c5fb90bbaef1cc",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.3096349835395813
+        },
+        {
+          "contract_id": "c557a82607165bb8d077767555e9ecfd",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.3100748062133789
+        },
+        {
+          "contract_id": "f5767a1bcfba57c7f5d07b9404a9ac3a",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.31607723236083984
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_10",
+      "category": "affiliates",
+      "risk_level": "HIGH",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "8cd7e22efa54a11421d1291c5e7fa8f7",
+          "clause_type": "Handling of Affiliates",
+          "match_id": "AFFL_101",
+          "risk_level": "LOW",
+          "distance": 0.4234932065010071
+        },
+        {
+          "contract_id": "8cd7e22efa54a11421d1291c5e7fa8f7",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_01",
+          "risk_level": "MEDIUM",
+          "distance": 0.4235600233078003
+        },
+        {
+          "contract_id": "8cd7e22efa54a11421d1291c5e7fa8f7",
+          "clause_type": "Compelled Disclosure",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.42412179708480835
+        },
+        {
+          "contract_id": "8cd7e22efa54a11421d1291c5e7fa8f7",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.42818164825439453
+        },
+        {
+          "contract_id": "b9bfe58b6aa5e99ced3783edcc3ce9fc",
+          "clause_type": "Handling of Affiliates",
+          "match_id": "AFFL_100",
+          "risk_level": "LOW",
+          "distance": 0.439594566822052
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_11",
+      "category": "governing_law",
+      "risk_level": "CRITICAL",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "4dc4b987edb6feaa621d8a69077f1805",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.42360979318618774
+        },
+        {
+          "contract_id": "65a3e65d40fe56d47085e906639416f5",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.4722675085067749
+        },
+        {
+          "contract_id": "e8c3dba716c8e978a0711a641f96c7c1",
+          "clause_type": "Mandatory Arbitration",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.4935297966003418
+        },
+        {
+          "contract_id": "04bf0791804e8487c91ab84eaa47a335",
+          "clause_type": "Dispute Resolution",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.5001764297485352
+        },
+        {
+          "contract_id": "5f3d048c41eb52fa17ad94786ccdd6c8",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_RF_02",
+          "risk_level": "HIGH",
+          "distance": 0.5130770802497864
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_12",
+      "category": "confidentiality",
+      "risk_level": "CRITICAL",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "db004ff0a64417b9987241241b209c69",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.34534478187561035
+        },
+        {
+          "contract_id": "b6323928675ffdb3a92be0a3fc863f59",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.38554221391677856
+        },
+        {
+          "contract_id": "c2204c05cbc3275ba19203517e6631d0",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.3885433077812195
+        },
+        {
+          "contract_id": "c752e2d7cdedb69cccfead03d040a93b",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.3930259943008423
+        },
+        {
+          "contract_id": "99991fda39f5d1bc0076f36d9f86d6d5",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.3949798345565796
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_13",
+      "category": "confidentiality",
+      "risk_level": "LOW",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "db004ff0a64417b9987241241b209c69",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.31321847438812256
+        },
+        {
+          "contract_id": "a0ccd78c9587178ea47d960208ae4b5e",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_101",
+          "risk_level": "LOW",
+          "distance": 0.3370699882507324
+        },
+        {
+          "contract_id": "fe7e3cb97ff65f119e5d5f2f2e5690bd",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_RF_02",
+          "risk_level": "HIGH",
+          "distance": 0.33717143535614014
+        },
+        {
+          "contract_id": "b6323928675ffdb3a92be0a3fc863f59",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.33968138694763184
+        },
+        {
+          "contract_id": "c752e2d7cdedb69cccfead03d040a93b",
+          "clause_type": "Definition of Confidential Information",
+          "match_id": "CI_DEF_100",
+          "risk_level": "LOW",
+          "distance": 0.3524511456489563
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_14",
+      "category": "duration",
+      "risk_level": "LOW",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "cbbcc01ea9cfa4ec8bfa27f0f9f71088",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.3811877965927124
+        },
+        {
+          "contract_id": "c2204c05cbc3275ba19203517e6631d0",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.3929845094680786
+        },
+        {
+          "contract_id": "c557a82607165bb8d077767555e9ecfd",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_101",
+          "risk_level": "LOW",
+          "distance": 0.39337068796157837
+        },
+        {
+          "contract_id": "1b851a77e5a24dcf064e29959d49e583",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.3993058204650879
+        },
+        {
+          "contract_id": "c557a82607165bb8d077767555e9ecfd",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_01",
+          "risk_level": "MEDIUM",
+          "distance": 0.4046694040298462
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_15",
+      "category": "governing_law",
+      "risk_level": "LOW",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "c2204c05cbc3275ba19203517e6631d0",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_RF_02",
+          "risk_level": "HIGH",
+          "distance": 0.3011224865913391
+        },
+        {
+          "contract_id": "02663ab1234ba5aec4cf370839a28eff",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_100",
+          "risk_level": "LOW",
+          "distance": 0.3476773500442505
+        },
+        {
+          "contract_id": "db004ff0a64417b9987241241b209c69",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_100",
+          "risk_level": "LOW",
+          "distance": 0.34857362508773804
+        },
+        {
+          "contract_id": "c679c8394acaa72a263e8ff71b434c04",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_RF_02",
+          "risk_level": "HIGH",
+          "distance": 0.37955164909362793
+        },
+        {
+          "contract_id": "66520c735c79ca61b3e399c3ce4ea290",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_100",
+          "risk_level": "LOW",
+          "distance": 0.3815973401069641
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_16",
+      "category": "return_destruction",
+      "risk_level": "LOW",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "a5e870425591120111a5ca514b00142d",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_100",
+          "risk_level": "LOW",
+          "distance": 0.4396415948867798
+        },
+        {
+          "contract_id": "d35669c46ad4b8d30e5f09b4eb94d889",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.4474472403526306
+        },
+        {
+          "contract_id": "332513ea156ad0fc36f0f84be998933b",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_100",
+          "risk_level": "LOW",
+          "distance": 0.452380895614624
+        },
+        {
+          "contract_id": "f5767a1bcfba57c7f5d07b9404a9ac3a",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.4624830484390259
+        },
+        {
+          "contract_id": "c557a82607165bb8d077767555e9ecfd",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.4629206657409668
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_17",
+      "category": "exclusions",
+      "risk_level": "LOW",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "fdf657ad612664d6f363040992f9a93c",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_101",
+          "risk_level": "LOW",
+          "distance": 0.4117388129234314
+        },
+        {
+          "contract_id": "5fef505c7e8c60c597f150f2f2976684",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_101",
+          "risk_level": "LOW",
+          "distance": 0.44135063886642456
+        },
+        {
+          "contract_id": "a5e870425591120111a5ca514b00142d",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_100",
+          "risk_level": "LOW",
+          "distance": 0.44514185190200806
+        },
+        {
+          "contract_id": "05947711a24a5b7ce401911d31e19c91",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_101",
+          "risk_level": "LOW",
+          "distance": 0.4496995210647583
+        },
+        {
+          "contract_id": "247166e0245431dcf97ee884f1f07e35",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_101",
+          "risk_level": "LOW",
+          "distance": 0.45352011919021606
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_18",
+      "category": "use",
+      "risk_level": "LOW",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "3bb60c4310de5716f6ab389822851f1d",
+          "clause_type": "Permitted Use (Purpose)",
+          "match_id": "USE_100",
+          "risk_level": "LOW",
+          "distance": 0.35238176584243774
+        },
+        {
+          "contract_id": "fdf657ad612664d6f363040992f9a93c",
+          "clause_type": "Permitted Use (Purpose)",
+          "match_id": "USE_100",
+          "risk_level": "LOW",
+          "distance": 0.3968687653541565
+        },
+        {
+          "contract_id": "f1bfe37debd61ba519ec2671755a49a9",
+          "clause_type": "Permitted Use (Purpose)",
+          "match_id": "USE_100",
+          "risk_level": "LOW",
+          "distance": 0.41702306270599365
+        },
+        {
+          "contract_id": "3d27b72284c34b269d71d12ed10383d8",
+          "clause_type": "Permitted Use (Purpose)",
+          "match_id": "USE_100",
+          "risk_level": "LOW",
+          "distance": 0.43116486072540283
+        },
+        {
+          "contract_id": "0f32a3a54d9c1e42d26f66746821c3bf",
+          "clause_type": "Permitted Use (Purpose)",
+          "match_id": "USE_100",
+          "risk_level": "LOW",
+          "distance": 0.43838971853256226
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_19",
+      "category": "affiliates",
+      "risk_level": "LOW",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "a936f23f68928e47d1a2372391080b3a",
+          "clause_type": "Handling of Affiliates",
+          "match_id": "AFFL_101",
+          "risk_level": "LOW",
+          "distance": 0.4038429260253906
+        },
+        {
+          "contract_id": "4dca42c1cd7e821ce47a4733959b06d3",
+          "clause_type": "Handling of Affiliates",
+          "match_id": "AFFL_101",
+          "risk_level": "LOW",
+          "distance": 0.4108450412750244
+        },
+        {
+          "contract_id": "80b10762496b1fbcf86f729528d30fed",
+          "clause_type": "Handling of Affiliates",
+          "match_id": "AFFL_101",
+          "risk_level": "LOW",
+          "distance": 0.4132448434829712
+        },
+        {
+          "contract_id": "ff1acd5eeeed81b541c889eefa0753a7",
+          "clause_type": "Handling of Affiliates",
+          "match_id": "AFFL_101",
+          "risk_level": "LOW",
+          "distance": 0.4266928434371948
+        },
+        {
+          "contract_id": "ddc38fe2a658d2c4ea119bf21242eefb",
+          "clause_type": "Handling of Affiliates",
+          "match_id": "AFFL_101",
+          "risk_level": "LOW",
+          "distance": 0.4288017153739929
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_20",
+      "category": "unrecognized",
+      "risk_level": "HIGH",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "fdf657ad612664d6f363040992f9a93c",
+          "clause_type": "Non-Solicitation",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.3970643877983093
+        },
+        {
+          "contract_id": "c679c8394acaa72a263e8ff71b434c04",
+          "clause_type": "Non-Solicitation",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.4044792652130127
+        },
+        {
+          "contract_id": "c2204c05cbc3275ba19203517e6631d0",
+          "clause_type": "Non-Solicitation",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.40988439321517944
+        },
+        {
+          "contract_id": "e33d3ca6885f31faa68b2ab766afc86b",
+          "clause_type": "Non-Solicitation",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.42506712675094604
+        },
+        {
+          "contract_id": "05947711a24a5b7ce401911d31e19c91",
+          "clause_type": "Non-Solicitation",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.4287385940551758
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_21",
+      "category": "exclusions",
+      "risk_level": "HIGH",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "c2204c05cbc3275ba19203517e6631d0",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.44154566526412964
+        },
+        {
+          "contract_id": "7a20fb6f63aad5ff33abf4db2eb38950",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_01",
+          "risk_level": "MEDIUM",
+          "distance": 0.4571164846420288
+        },
+        {
+          "contract_id": "8ae728a5bcd032bfd6dee53f2e85c29a",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.4602811932563782
+        },
+        {
+          "contract_id": "4dca42c1cd7e821ce47a4733959b06d3",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.4605223536491394
+        },
+        {
+          "contract_id": "b4e221e3ca291a3c049038a4ae36eaaa",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_01",
+          "risk_level": "MEDIUM",
+          "distance": 0.4635813236236572
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_22",
+      "category": "exclusions",
+      "risk_level": "CRITICAL",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "b9bfe58b6aa5e99ced3783edcc3ce9fc",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_RF_02",
+          "risk_level": "HIGH",
+          "distance": 0.419189453125
+        },
+        {
+          "contract_id": "c557a82607165bb8d077767555e9ecfd",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_101",
+          "risk_level": "LOW",
+          "distance": 0.4327728748321533
+        },
+        {
+          "contract_id": "4dc4b987edb6feaa621d8a69077f1805",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_RF_02",
+          "risk_level": "HIGH",
+          "distance": 0.4445989727973938
+        },
+        {
+          "contract_id": "c2149cc784d2d783c2de0c7b2f02a12f",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_101",
+          "risk_level": "LOW",
+          "distance": 0.4629349112510681
+        },
+        {
+          "contract_id": "4dca42c1cd7e821ce47a4733959b06d3",
+          "clause_type": "Exclusions from Confidentiality (Carve-Outs)",
+          "match_id": "EXCL_101",
+          "risk_level": "LOW",
+          "distance": 0.46847444772720337
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_23",
+      "category": "use",
+      "risk_level": "MEDIUM",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "a74db2fc6a5dc1e0dbbb80e951a475c9",
+          "clause_type": "Specific Performance",
+          "match_id": "UNR_RF_01",
+          "risk_level": "LOW",
+          "distance": 0.5810593366622925
+        },
+        {
+          "contract_id": "332513ea156ad0fc36f0f84be998933b",
+          "clause_type": "Compelled Disclosure",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.5855593681335449
+        },
+        {
+          "contract_id": "ec0c342ef16c55d2f88469e809f3943f",
+          "clause_type": "Permitted Use (Purpose)",
+          "match_id": "USE_101",
+          "risk_level": "LOW",
+          "distance": 0.5863519906997681
+        },
+        {
+          "contract_id": "332513ea156ad0fc36f0f84be998933b",
+          "clause_type": "Standard Boilerplate",
+          "match_id": "UNR_RF_01",
+          "risk_level": "LOW",
+          "distance": 0.5880296230316162
+        },
+        {
+          "contract_id": "f92281bfad4456a655e3cc93e14a8fdd",
+          "clause_type": "Compelled Disclosure",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.5912090539932251
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_24",
+      "category": "duration",
+      "risk_level": "MEDIUM",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "8cd7e22efa54a11421d1291c5e7fa8f7",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_01",
+          "risk_level": "MEDIUM",
+          "distance": 0.2703911066055298
+        },
+        {
+          "contract_id": "c557a82607165bb8d077767555e9ecfd",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_01",
+          "risk_level": "MEDIUM",
+          "distance": 0.29774051904678345
+        },
+        {
+          "contract_id": "80b10762496b1fbcf86f729528d30fed",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.3001084327697754
+        },
+        {
+          "contract_id": "ddc38fe2a658d2c4ea119bf21242eefb",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_100",
+          "risk_level": "LOW",
+          "distance": 0.31082552671432495
+        },
+        {
+          "contract_id": "05947711a24a5b7ce401911d31e19c91",
+          "clause_type": "Term of Confidentiality (Duration)",
+          "match_id": "TERM_RF_03",
+          "risk_level": "CRITICAL",
+          "distance": 0.3129538297653198
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_25",
+      "category": "confidentiality",
+      "risk_level": "CRITICAL",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "86a578a6e19238530935b1f54a554b36",
+          "clause_type": "Equitable Relief",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.5756219029426575
+        },
+        {
+          "contract_id": "4fd432d8ce6796dabc17d3838d8539a2",
+          "clause_type": "Standard Boilerplate",
+          "match_id": "UNR_RF_01",
+          "risk_level": "LOW",
+          "distance": 0.5922261476516724
+        },
+        {
+          "contract_id": "d5d5a179035c14cdc340ef96e0080a7a",
+          "clause_type": "Injunctive Relief",
+          "match_id": "UNR_RF_01",
+          "risk_level": "MEDIUM",
+          "distance": 0.5967723727226257
+        },
+        {
+          "contract_id": "4fd432d8ce6796dabc17d3838d8539a2",
+          "clause_type": "Injunctive Relief",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.5981006622314453
+        },
+        {
+          "contract_id": "e29c3877a103aaefcf77ebb110f981a5",
+          "clause_type": "Injunctive Relief",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.598518967628479
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_26",
+      "category": "return_destruction",
+      "risk_level": "HIGH",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "ff1acd5eeeed81b541c889eefa0753a7",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_101",
+          "risk_level": "LOW",
+          "distance": 0.4001126289367676
+        },
+        {
+          "contract_id": "c36f3cd714fcc8db9680d23f5faa8439",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_01",
+          "risk_level": "MEDIUM",
+          "distance": 0.4469601511955261
+        },
+        {
+          "contract_id": "c0125d77e2ef0b53a7490234828629d8",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_01",
+          "risk_level": "MEDIUM",
+          "distance": 0.4663551449775696
+        },
+        {
+          "contract_id": "bf331c53fe1197f9f0e634dc3fece13e",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_RF_01",
+          "risk_level": "MEDIUM",
+          "distance": 0.4728248715400696
+        },
+        {
+          "contract_id": "fdf657ad612664d6f363040992f9a93c",
+          "clause_type": "Return or Destruction of Information",
+          "match_id": "RETURN_100",
+          "risk_level": "LOW",
+          "distance": 0.4741497039794922
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_27",
+      "category": "governing_law",
+      "risk_level": "HIGH",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "c2204c05cbc3275ba19203517e6631d0",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_RF_02",
+          "risk_level": "HIGH",
+          "distance": 0.4644854664802551
+        },
+        {
+          "contract_id": "f92281bfad4456a655e3cc93e14a8fdd",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.46982038021087646
+        },
+        {
+          "contract_id": "58c9aad6cf2abcb975e249ebea5d9688",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_101",
+          "risk_level": "LOW",
+          "distance": 0.47476762533187866
+        },
+        {
+          "contract_id": "db004ff0a64417b9987241241b209c69",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_100",
+          "risk_level": "LOW",
+          "distance": 0.48062384128570557
+        },
+        {
+          "contract_id": "b6323928675ffdb3a92be0a3fc863f59",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_RF_01",
+          "risk_level": "CRITICAL",
+          "distance": 0.49588918685913086
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_28",
+      "category": "unrecognized",
+      "risk_level": "HIGH",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "e31676b3fba3d474985f08fef9bfaf03",
+          "clause_type": "Export Controls",
+          "match_id": "UNR_RF_01",
+          "risk_level": "LOW",
+          "distance": 0.3530740737915039
+        },
+        {
+          "contract_id": "a0ccd78c9587178ea47d960208ae4b5e",
+          "clause_type": "Export Controls",
+          "match_id": "UNR_RF_01",
+          "risk_level": "LOW",
+          "distance": 0.38604235649108887
+        },
+        {
+          "contract_id": "64f653c319b0834b197b6ad2c575af1a",
+          "clause_type": "No Obligation to Negotiate",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.4502834677696228
+        },
+        {
+          "contract_id": "db004ff0a64417b9987241241b209c69",
+          "clause_type": "Handling of Affiliates",
+          "match_id": "AFFL_101",
+          "risk_level": "LOW",
+          "distance": 0.4510982632637024
+        },
+        {
+          "contract_id": "3d8896809d808aaf152cf2f982851908",
+          "clause_type": "Export Compliance",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.4579699635505676
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_29",
+      "category": "confidentiality",
+      "risk_level": "HIGH",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 0.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "ef4cd4acc1245ad2d7368d007efedfb6",
+          "clause_type": "Prior Inventions",
+          "match_id": "UNR_RF_01",
+          "risk_level": "MEDIUM",
+          "distance": 0.3996580243110657
+        },
+        {
+          "contract_id": "cb5b1968caa6b9a951412311bca77a9f",
+          "clause_type": "Non-Solicitation",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.40093880891799927
+        },
+        {
+          "contract_id": "cb5b1968caa6b9a951412311bca77a9f",
+          "clause_type": "Non-Competition",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.4060012102127075
+        },
+        {
+          "contract_id": "cb5b1968caa6b9a951412311bca77a9f",
+          "clause_type": "Invention Assignment",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.4116674065589905
+        },
+        {
+          "contract_id": "d73afdb784cb0d78e49f9eb7f8217a05",
+          "clause_type": "Governing Law & Jurisdiction",
+          "match_id": "GOV_101",
+          "risk_level": "LOW",
+          "distance": 0.41910845041275024
+        }
+      ]
+    },
+    {
+      "query_id": "RQ_30",
+      "category": "unrecognized",
+      "risk_level": "HIGH",
+      "num_expected": 0,
+      "num_retrieved": 10,
+      "flag_recall": 1.0,
+      "recall@5": 0.0,
+      "precision@5": 0.0,
+      "recall@10": 0.0,
+      "precision@10": 0.0,
+      "mrr": 0.0,
+      "ndcg": 0.0,
+      "retrieved_details": [
+        {
+          "contract_id": "db004ff0a64417b9987241241b209c69",
+          "clause_type": "Injunctive Relief",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.32599329948425293
+        },
+        {
+          "contract_id": "d35669c46ad4b8d30e5f09b4eb94d889",
+          "clause_type": "Injunctive Relief",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.36392802000045776
+        },
+        {
+          "contract_id": "a379d8a70e3f5c317078e4cb92bec8f0",
+          "clause_type": "Injunctive Relief",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.3659864664077759
+        },
+        {
+          "contract_id": "c2204c05cbc3275ba19203517e6631d0",
+          "clause_type": "Injunctive Relief",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.374796986579895
+        },
+        {
+          "contract_id": "a690a18d80e339c882febf1b56eda53d",
+          "clause_type": "Injunctive Relief",
+          "match_id": "UNR_RF_01",
+          "risk_level": "HIGH",
+          "distance": 0.37842196226119995
+        }
+      ]
+    }
+  ]
+}

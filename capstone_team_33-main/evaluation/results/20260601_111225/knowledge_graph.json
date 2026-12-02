@@ -1,0 +1,78 @@
+{
+  "entity_accuracy": {
+    "node_label_counts": {
+      "ContractClause": 3112,
+      "RedFlag": 19,
+      "StandardPosition": 14,
+      "ClauseCategory": 9,
+      "Contract": 293
+    },
+    "missing_labels": [],
+    "null_property_counts": {
+      "id": 0,
+      "party_a": 0,
+      "party_b": 0
+    },
+    "entity_accuracy": 1.0,
+    "properties_checked": 879
+  },
+  "relationship_accuracy": {
+    "relationship_counts": {
+      "CONTAINS_CLAUSE": 3112,
+      "HAS_RISK": 19,
+      "HAS_STANDARD": 14,
+      "MATCHES_STANDARD": 1261,
+      "TRIGGERS_RISK": 1842
+    },
+    "missing_relationship_types": [],
+    "orphan_clauses": 0,
+    "orphan_red_flags": 0,
+    "orphan_standard_positions": 0,
+    "total_orphans": 0,
+    "orphan_rate": 0.0,
+    "unlinked_categories": [
+      "Internal Definitions (For AI Knowledge Graph)"
+    ],
+    "relationship_accuracy": 1.0
+  },
+  "graph_coverage": {
+    "expected_contracts": 293,
+    "graph_contracts": 293,
+    "contract_coverage": 1.0,
+    "expected_categories": [
+      "Definition of Confidential Information",
+      "Term of Confidentiality (Duration)",
+      "Permitted Use (Purpose)",
+      "Exclusions from Confidentiality (Carve-Outs)",
+      "Governing Law & Jurisdiction",
+      "Return or Destruction of Information",
+      "Handling of Affiliates",
+      "Policy: Unrecognized Clauses"
+    ],
+    "graph_categories": [
+      "Term of Confidentiality (Duration)",
+      "Definition of Confidential Information",
+      "Handling of Affiliates",
+      "Internal Definitions (For AI Knowledge Graph)",
+      "Policy: Unrecognized Clauses",
+      "Governing Law & Jurisdiction",
+      "Return or Destruction of Information",
+      "Permitted Use (Purpose)",
+      "Exclusions from Confidentiality (Carve-Outs)"
+    ],
+    "missing_categories": [],
+    "category_coverage": 1.0,
+    "red_flags_in_graph": 19,
+    "standard_positions_in_graph": 14,
+    "test_contamination_count": 0,
+    "contaminated_test_ids": []
+  },
+  "summary": {
+    "entity_accuracy_score": 1.0,
+    "relationship_accuracy_score": 1.0,
+    "contract_coverage": 1.0,
+    "category_coverage": 1.0,
+    "orphan_rate": 0.0,
+    "test_contamination": false
+  }
+}

@@ -1,0 +1,11 @@
+- `[x]` Implementation Plan Approved
+- `[x]` Create `scratch/run_context_ablation.py`
+  - `[x]` Implement `AblatedLegalAgent` with mode selection
+  - `[x]` Build prediction loops for Modes B, C, D
+- `[x]` Execute 600 LLM Inferences (Background Task)
+- `[x]` Create `scratch/compute_context_ablation_metrics.py`
+  - `[x]` Load all 5 prediction files (A, B, C, D, E)
+  - `[x]` Compute metrics (Exact, Family, Risk, Category)
+  - `[x]` Output table and qualitative examples
+- `[x]` Run metrics script
+- `[x]` Update `walkthrough.md` with results

@@ -1,0 +1,615 @@
+{
+  "processing_success_rate": 1.0,
+  "retrieval_success_rate": 1.0,
+  "graph_query_success_rate": 1.0,
+  "processing_success": 74,
+  "processing_fail": 0,
+  "retrieval_success": 74,
+  "retrieval_fail": 0,
+  "graph_success": 74,
+  "graph_fail": 0,
+  "total_contracts": 74,
+  "latency": {
+    "avg_total_s": 0.2912,
+    "std_total_s": 0.1365,
+    "avg_metadata_s": 1e-06,
+    "avg_segmentation_s": 0.00103,
+    "avg_chroma_clause_s": 0.011607,
+    "avg_chroma_playbook_s": 0.009604,
+    "avg_neo4j_s": 0.006067
+  },
+  "per_contract_results": [
+    {
+      "contract_id": "031470434423a8c40105a4b404ced88b",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 1.335
+    },
+    {
+      "contract_id": "084e6947bd0c4e5e287e6fa0a71b53bf",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.323
+    },
+    {
+      "contract_id": "0859334b76224ff82c1312ae7b2b5da1",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2773
+    },
+    {
+      "contract_id": "08dca3b236c9f5b6b03b3e546e4daeda",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 17,
+      "total_latency_s": 0.4839
+    },
+    {
+      "contract_id": "0a42e159b33ed521c4157d8babfaf3c1",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2723
+    },
+    {
+      "contract_id": "12bfa941d21dca1f147cca6423c4e80a",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.3033
+    },
+    {
+      "contract_id": "130c8ecc159401fc5c83d56200848a29",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.2638
+    },
+    {
+      "contract_id": "22a9ca6c51304892ecda7c2a7c247d45",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.3008
+    },
+    {
+      "contract_id": "2385feca03476ca2bf9acca525a12a60",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 7,
+      "total_latency_s": 0.1622
+    },
+    {
+      "contract_id": "25572e291f5db140343e873745a39561",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.3208
+    },
+    {
+      "contract_id": "2880b467de68b29fae439ce40c07a82a",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.2884
+    },
+    {
+      "contract_id": "2a5570f9e3da19693485209ccba614e7",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.325
+    },
+    {
+      "contract_id": "2b5702dbae143d75275161125a65cf81",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.3295
+    },
+    {
+      "contract_id": "2b72f7fc2e04f6f08a77d4162e3be3eb",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.32
+    },
+    {
+      "contract_id": "2bf3498214fb0e9a3e83622600210881",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.3485
+    },
+    {
+      "contract_id": "33223e925bb4c8b95a2e9d71bd406c2d",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2561
+    },
+    {
+      "contract_id": "369515a9d77c4ae3f5ae876a051abf25",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2561
+    },
+    {
+      "contract_id": "3bb48ca7f08b32a2253232c5f825bee7",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 9,
+      "total_latency_s": 0.2506
+    },
+    {
+      "contract_id": "41a5c23ade4478c4c34200f2088da140",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.3191
+    },
+    {
+      "contract_id": "43568120ee0987b6dc67d4cf0f5b4802",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.3733
+    },
+    {
+      "contract_id": "435fb4cdacfab964d3f243d3002a903b",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2482
+    },
+    {
+      "contract_id": "5180f107324abcab9d9ff81aee2db8d3",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2349
+    },
+    {
+      "contract_id": "53c8f90cfb5fb49177c9cb160e53f17b",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.298
+    },
+    {
+      "contract_id": "5a67c4370c9b6da69651a2f80c7b7f8d",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2732
+    },
+    {
+      "contract_id": "5be1ea607c7763ae42c61e9fc0fa2ec1",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 13,
+      "total_latency_s": 0.3711
+    },
+    {
+      "contract_id": "5e8ed1b309f6e268d9de11adc29def6f",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 13,
+      "total_latency_s": 0.3401
+    },
+    {
+      "contract_id": "5f2b220f4f74e073b05e2e27aa9dec6e",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 8,
+      "total_latency_s": 0.2067
+    },
+    {
+      "contract_id": "5f542bf5a9d00298d7743fd2acbcbfd5",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 15,
+      "total_latency_s": 0.4093
+    },
+    {
+      "contract_id": "6211e890a4e0b485e2aea5650bbcc8c1",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2426
+    },
+    {
+      "contract_id": "64abe3bf110e45ead01aad142e549a45",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.3507
+    },
+    {
+      "contract_id": "681252beafbf669feb208e4ccff38764",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 9,
+      "total_latency_s": 0.2138
+    },
+    {
+      "contract_id": "7104ac1e62f026d1659baf8edb59cef2",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2282
+    },
+    {
+      "contract_id": "715f780df436bd9bf4cd8d0883087bf5",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 8,
+      "total_latency_s": 0.183
+    },
+    {
+      "contract_id": "72426f719218c2a13bc8691caf566f5c",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2339
+    },
+    {
+      "contract_id": "72e7636fdccbfe8eea79c281f2e7a060",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.2622
+    },
+    {
+      "contract_id": "7aaea789c153895efa4dc2cdb239bf7c",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 15,
+      "total_latency_s": 0.4209
+    },
+    {
+      "contract_id": "7d0609e79512805f21a1c96ed751dd56",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.3247
+    },
+    {
+      "contract_id": "9436bf2d6f219936711abf8357a054aa",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2379
+    },
+    {
+      "contract_id": "95370d54d5db8e7251c009be1a7b2f24",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2269
+    },
+    {
+      "contract_id": "96e343b9123175bd6625537e27275ee0",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.2509
+    },
+    {
+      "contract_id": "99dcd3ce09b66f2e227179775677cca5",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.3106
+    },
+    {
+      "contract_id": "9c05001246961d7ebcaa6e1758c808e6",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 9,
+      "total_latency_s": 0.2508
+    },
+    {
+      "contract_id": "9d285b6ebdabec6eddf87be1a6a6beda",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.3199
+    },
+    {
+      "contract_id": "9d70181e77cf74279fb6712c569da104",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.2897
+    },
+    {
+      "contract_id": "a1c8a16acba29200a9bf1caeccfaac90",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.3015
+    },
+    {
+      "contract_id": "a4460113a76297d8670fa741a1cb2c46",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.2741
+    },
+    {
+      "contract_id": "a4ceaa00f2078f5350e3b11ea4108ac9",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.3512
+    },
+    {
+      "contract_id": "ad8867327f8202a3e4175eb9bf93970b",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2774
+    },
+    {
+      "contract_id": "af7e0fefad62fc589c126cd4cd44dbf3",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.261
+    },
+    {
+      "contract_id": "b8cf042cf13ce2173e797cd66337312e",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.39
+    },
+    {
+      "contract_id": "b970c7aa92ceff20f116a49c87cbfda0",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 8,
+      "total_latency_s": 0.1958
+    },
+    {
+      "contract_id": "ba91f088d45bf7314d395f06632193b0",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.2675
+    },
+    {
+      "contract_id": "c7871f8e79dca4e051a17b51a411dc98",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 6,
+      "total_latency_s": 0.1387
+    },
+    {
+      "contract_id": "cce6a9643be4abacd213753c964ff747",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.2381
+    },
+    {
+      "contract_id": "d022d8bf8c1c63e1e018ce081404b552",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.2681
+    },
+    {
+      "contract_id": "d1c8c8d7aa29dfe5534ba84e1c57a60b",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2496
+    },
+    {
+      "contract_id": "d4566b17b742d10442e98756b95a2730",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.2608
+    },
+    {
+      "contract_id": "d6f15390ac99f5de8ef919d8df8e5412",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2642
+    },
+    {
+      "contract_id": "da530a36ab5feb39180e93a73618facd",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 9,
+      "total_latency_s": 0.2264
+    },
+    {
+      "contract_id": "da6a4e9e5efb25bf1c0caacc891678a7",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 9,
+      "total_latency_s": 0.2105
+    },
+    {
+      "contract_id": "def3a7beaafe33a4cac8bf9e5bcd3273",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.2889
+    },
+    {
+      "contract_id": "e22152ac3ddc7cd28500eb43f77c022a",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.2886
+    },
+    {
+      "contract_id": "e472889a99ad47b452af0b812684d2a5",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 9,
+      "total_latency_s": 0.2339
+    },
+    {
+      "contract_id": "e90afd0c36ad8ce86d62ef0cbe75cde3",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 12,
+      "total_latency_s": 0.3508
+    },
+    {
+      "contract_id": "e9b2c9a0186676cb78d90d4453ebe499",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.26
+    },
+    {
+      "contract_id": "eb5eb1e0ff77ed33061c4e44b6a2cfc9",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 10,
+      "total_latency_s": 0.2387
+    },
+    {
+      "contract_id": "ed628279ee4b76e83bacb17d0af2b28f",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.271
+    },
+    {
+      "contract_id": "f1ba8bc31a7fd820dc8b7dde3267f2e3",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 9,
+      "total_latency_s": 0.2219
+    },
+    {
+      "contract_id": "f22b2621219fa5721dd79d71196bae22",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 9,
+      "total_latency_s": 0.2181
+    },
+    {
+      "contract_id": "f4c39490e63ee60b91f354c6b00a413b",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.3123
+    },
+    {
+      "contract_id": "f4dac00c09a763dfb4acd109e1731690",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 9,
+      "total_latency_s": 0.214
+    },
+    {
+      "contract_id": "f7874fb1b1650af90316fe514bbbccd3",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 11,
+      "total_latency_s": 0.268
+    },
+    {
+      "contract_id": "f8cd75f1f7cd340f6cdaefcad8480fce",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 6,
+      "total_latency_s": 0.1536
+    },
+    {
+      "contract_id": "f9b58bc2953d789ffbd98878be20199d",
+      "processing_ok": true,
+      "retrieval_ok": true,
+      "graph_ok": true,
+      "num_clauses": 8,
+      "total_latency_s": 0.2151
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+=== 1. Unique Ground-Truth Labels ===
+  - Antitrust / Debt Trees
+  - Attorney-Client Privilege
+  - Attorneys' Fees
+  - Cleansing Provision
+  - Click Through Agreements
+  - Co-Bidders & Financing
+  - Common Interest / Privilege
+  - Compelled Disclosure
+  - Compensation
+  - Compliance with Laws
+  - Compliance with Securities Laws
+  - Conflict Waiver
+  - Consideration/Severance
+  - Definition of Confidential Information
+  - Disclaimer
+  - Disclaimer and No License
+  - Dispute Resolution
+  - Employment Terms and Duties
+  - Equitable Relief
+  - Exclusions from Confidentiality (Carve-Outs)
+  - Export Compliance
+  - Export Controls
+  - Export Restrictions
+  - Facilities and Expenses
+  - Feedback
+  - Financing Restrictions
+  - For Cause Definition
+  - Governing Law & Jurisdiction
+  - Handling of Affiliates
+  - Indemnification
+  - Independent Development
+  - Injunctive Relief
+  - Insider Trading
+  - Intellectual Property
+  - Legal Expenses
+  - Marketing Restrictions
+  - Mutual Rights
+  - Mutuality
+  - NBC Universal Exclusion
+  - No Grant of Rights
+  - No License
+  - No Obligation of Disclosure
+  - No Obligation to Proceed
+  - Non-Circumvention
+  - Non-Competition
+  - Non-Disclosure of Discussions
+  - Non-Publicity
+  - Non-Solicit / Non-Divert
+  - Non-Solicitation
+  - Non-solicitation
+  - Oral Disclosure Marking
+  - Oral Disclosure Procedure
+  - Permitted Use (Purpose)
+  - Preservation of Disputes
+  - Prevailing Party Fees
+  - Privilege / Common Interest
+  - Publicity
+  - Residuals
+  - Return or Destruction of Information
+  - Revenue Share / Exclusivity
+  - Securities Law / Insider Trading
+  - Specific Performance
+  - Standard Boilerplate
+  - Standstill
+  - Standstill & Non-Solicit
+  - Standstill / Exclusivity
+  - Superior Proposal / Merger Integration
+  - Teaming / Non-Compete
+  - Term of Confidentiality (Duration)
+  - Termination
+  - Three-Party Structure
+  - Title
+  - Trading Limitations
+  - Trading Provision
+  - Vacations and Holidays
+
+=== 2. Unique Predicted Labels ===
+  - Definition of Confidential Information
+  - Exclusions from Confidentiality (Carve-Outs)
+  - Governing Law & Jurisdiction
+  - Handling of Affiliates
+  - Non-Competition
+  - Non-Solicitation
+  - Permitted Use (Purpose)
+  - Policy: Unrecognized Clauses
+  - Required Disclosure
+  - Return or Destruction of Information
+  - Standard Boilerplate
+  - Term of Confidentiality (Duration)
+  - Warranty Disclaimer
+
+=== 3. Class Distribution (Ground Truth) ===
+  Term of Confidentiality (Duration): 79
+  Definition of Confidential Information: 76
+  Return or Destruction of Information: 73
+  Permitted Use (Purpose): 72
+  Exclusions from Confidentiality (Carve-Outs): 72
+  Governing Law & Jurisdiction: 70
+  Handling of Affiliates: 58
+  Compelled Disclosure: 46
+  Standard Boilerplate: 46
+  Injunctive Relief: 45
+  Non-Solicitation: 30
+  Standstill: 29
+  Equitable Relief: 6
+  Dispute Resolution: 6
+  Insider Trading: 4
+  Export Controls: 3
+  Attorneys' Fees: 3
+  Indemnification: 3
+  Attorney-Client Privilege: 2
+  Compliance with Securities Laws: 2
+  Independent Development: 2
+  No Obligation to Proceed: 2
+  Oral Disclosure Marking: 2
+  No Grant of Rights: 2
+  Non-Disclosure of Discussions: 2
+  No License: 2
+  Non-Competition: 2
+  Three-Party Structure: 1
+  Cleansing Provision: 1
+  Disclaimer and No License: 1
+  Non-Solicit / Non-Divert: 1
+  Trading Provision: 1
+  Superior Proposal / Merger Integration: 1
+  Feedback: 1
+  Export Compliance: 1
+  Antitrust / Debt Trees: 1
+  Securities Law / Insider Trading: 1
+  Mutual Rights: 1
+  Preservation of Disputes: 1
+  Marketing Restrictions: 1
+  Title: 1
+  No Obligation of Disclosure: 1
+  Conflict Waiver: 1
+  Click Through Agreements: 1
+  Mutuality: 1
+  Standstill / Exclusivity: 1
+  Non-Circumvention: 1
+  Specific Performance: 1
+  Non-solicitation: 1
+  NBC Universal Exclusion: 1
+  Disclaimer: 1
+  Co-Bidders & Financing: 1
+  Legal Expenses: 1
+  Non-Publicity: 1
+  Residuals: 1
+  Trading Limitations: 1
+  Standstill & Non-Solicit: 1
+  Compliance with Laws: 1
+  Prevailing Party Fees: 1
+  Employment Terms and Duties: 1
+  Compensation: 1
+  Facilities and Expenses: 1
+  Vacations and Holidays: 1
+  Termination: 1
+  Export Restrictions: 1
+  Intellectual Property: 1
+  Revenue Share / Exclusivity: 1
+  Teaming / Non-Compete: 1
+  Oral Disclosure Procedure: 1
+  Privilege / Common Interest: 1
+  Publicity: 1
+  Common Interest / Privilege: 1
+  Financing Restrictions: 1
+  Consideration/Severance: 1
+  For Cause Definition: 1
+
+=== 3. Class Distribution (Predicted) ===
+  Definition of Confidential Information: 409
+  Policy: Unrecognized Clauses: 165
+  Exclusions from Confidentiality (Carve-Outs): 60
+  Term of Confidentiality (Duration): 49
+  Handling of Affiliates: 43
+  Governing Law & Jurisdiction: 13
+  Standard Boilerplate: 10
+  Return or Destruction of Information: 9
+  Required Disclosure: 9
+  Permitted Use (Purpose): 6
+  Non-Competition: 6
+  Non-Solicitation: 6
+  Warranty Disclaimer: 2
+
+=== 4. Top 50 Prediction/Ground-Truth pairs ===
+  Pred: Definition of Confidential Information | True: Term of Confidentiality (Duration) -> 45
+  Pred: Definition of Confidential Information | True: Definition of Confidential Information -> 44
+  Pred: Definition of Confidential Information | True: Exclusions from Confidentiality (Carve-Outs) -> 44
+  Pred: Definition of Confidential Information | True: Permitted Use (Purpose) -> 42
+  Pred: Policy: Unrecognized Clauses | True: Governing Law & Jurisdiction -> 41
+  Pred: Definition of Confidential Information | True: Handling of Affiliates -> 33
+  Pred: Definition of Confidential Information | True: Compelled Disclosure -> 32
+  Pred: Definition of Confidential Information | True: Return or Destruction of Information -> 31
+  Pred: Definition of Confidential Information | True: Standard Boilerplate -> 29
+  Pred: Policy: Unrecognized Clauses | True: Return or Destruction of Information -> 28
+  Pred: Definition of Confidential Information | True: Governing Law & Jurisdiction -> 18
+  Pred: Definition of Confidential Information | True: Non-Solicitation -> 18
+  Pred: Definition of Confidential Information | True: Injunctive Relief -> 18
+  Pred: Policy: Unrecognized Clauses | True: Injunctive Relief -> 17
+  Pred: Definition of Confidential Information | True: Standstill -> 17
+  Pred: Policy: Unrecognized Clauses | True: Definition of Confidential Information -> 13
+  Pred: Policy: Unrecognized Clauses | True: Exclusions from Confidentiality (Carve-Outs) -> 12
+  Pred: Policy: Unrecognized Clauses | True: Term of Confidentiality (Duration) -> 10
+  Pred: Exclusions from Confidentiality (Carve-Outs) | True: Permitted Use (Purpose) -> 7
+  Pred: Term of Confidentiality (Duration) | True: Term of Confidentiality (Duration) -> 7
+  Pred: Policy: Unrecognized Clauses | True: Permitted Use (Purpose) -> 6
+  Pred: Policy: Unrecognized Clauses | True: Handling of Affiliates -> 6
+  Pred: Exclusions from Confidentiality (Carve-Outs) | True: Handling of Affiliates -> 6
+  Pred: Exclusions from Confidentiality (Carve-Outs) | True: Term of Confidentiality (Duration) -> 6
+  Pred: Term of Confidentiality (Duration) | True: Permitted Use (Purpose) -> 6
+  Pred: Handling of Affiliates | True: Permitted Use (Purpose) -> 5
+  Pred: Handling of Affiliates | True: Term of Confidentiality (Duration) -> 5
+  Pred: Handling of Affiliates | True: Handling of Affiliates -> 5
+  Pred: Exclusions from Confidentiality (Carve-Outs) | True: Definition of Confidential Information -> 5
+  Pred: Exclusions from Confidentiality (Carve-Outs) | True: Exclusions from Confidentiality (Carve-Outs) -> 5
+  Pred: Exclusions from Confidentiality (Carve-Outs) | True: Return or Destruction of Information -> 5
+  Pred: Exclusions from Confidentiality (Carve-Outs) | True: Injunctive Relief -> 5
+  Pred: Term of Confidentiality (Duration) | True: Return or Destruction of Information -> 5
+  Pred: Policy: Unrecognized Clauses | True: Standard Boilerplate -> 5
+  Pred: Handling of Affiliates | True: Definition of Confidential Information -> 4
+  Pred: Exclusions from Confidentiality (Carve-Outs) | True: Compelled Disclosure -> 4
+  Pred: Handling of Affiliates | True: Standard Boilerplate -> 4
+  Pred: Term of Confidentiality (Duration) | True: Definition of Confidential Information -> 4
+  Pred: Term of Confidentiality (Duration) | True: Exclusions from Confidentiality (Carve-Outs) -> 4
+  Pred: Term of Confidentiality (Duration) | True: Handling of Affiliates -> 4
+  Pred: Term of Confidentiality (Duration) | True: Governing Law & Jurisdiction -> 4
+  Pred: Policy: Unrecognized Clauses | True: Dispute Resolution -> 4
+  Pred: Handling of Affiliates | True: Exclusions from Confidentiality (Carve-Outs) -> 3
+  Pred: Policy: Unrecognized Clauses | True: Compelled Disclosure -> 3
+  Pred: Policy: Unrecognized Clauses | True: Equitable Relief -> 3
+  Pred: Exclusions from Confidentiality (Carve-Outs) | True: Standstill -> 3
+  Pred: Exclusions from Confidentiality (Carve-Outs) | True: Non-Solicitation -> 3
+  Pred: Handling of Affiliates | True: Compelled Disclosure -> 3
+  Pred: Policy: Unrecognized Clauses | True: Non-Solicitation -> 3
+  Pred: Policy: Unrecognized Clauses | True: Standstill -> 3
+
+=== 5. Confusion Matrix (Row: True, Col: Pred) ===
+Labels order:
+  0: Antitrust / Debt Trees
+  1: Attorney-Client Privilege
+  2: Attorneys' Fees
+  3: Cleansing Provision
+  4: Click Through Agreements
+  5: Co-Bidders & Financing
+  6: Common Interest / Privilege
+  7: Compelled Disclosure
+  8: Compensation
+  9: Compliance with Laws
+  10: Compliance with Securities Laws
+  11: Conflict Waiver
+  12: Consideration/Severance
+  13: Definition of Confidential Information
+  14: Disclaimer
+  15: Disclaimer and No License
+  16: Dispute Resolution
+  17: Employment Terms and Duties
+  18: Equitable Relief
+  19: Exclusions from Confidentiality (Carve-Outs)
+  20: Export Compliance
+  21: Export Controls
+  22: Export Restrictions
+  23: Facilities and Expenses
+  24: Feedback
+  25: Financing Restrictions
+  26: For Cause Definition
+  27: Governing Law & Jurisdiction
+  28: Handling of Affiliates
+  29: Indemnification
+  30: Independent Development
+  31: Injunctive Relief
+  32: Insider Trading
+  33: Intellectual Property
+  34: Legal Expenses
+  35: Marketing Restrictions
+  36: Mutual Rights
+  37: Mutuality
+  38: NBC Universal Exclusion
+  39: No Grant of Rights
+  40: No License
+  41: No Obligation of Disclosure
+  42: No Obligation to Proceed
+  43: Non-Circumvention
+  44: Non-Competition
+  45: Non-Disclosure of Discussions
+  46: Non-Publicity
+  47: Non-Solicit / Non-Divert
+  48: Non-Solicitation
+  49: Non-solicitation
+  50: Oral Disclosure Marking
+  51: Oral Disclosure Procedure
+  52: Permitted Use (Purpose)
+  53: Policy: Unrecognized Clauses
+  54: Preservation of Disputes
+  55: Prevailing Party Fees
+  56: Privilege / Common Interest
+  57: Publicity
+  58: Required Disclosure
+  59: Residuals
+  60: Return or Destruction of Information
+  61: Revenue Share / Exclusivity
+  62: Securities Law / Insider Trading
+  63: Specific Performance
+  64: Standard Boilerplate
+  65: Standstill
+  66: Standstill & Non-Solicit
+  67: Standstill / Exclusivity
+  68: Superior Proposal / Merger Integration
+  69: Teaming / Non-Compete
+  70: Term of Confidentiality (Duration)
+  71: Termination
+  72: Three-Party Structure
+  73: Title
+  74: Trading Limitations
+  75: Trading Provision
+  76: Vacations and Holidays
+  77: Warranty Disclaimer
+Matrix:
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   2   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0  32   0   0   0   0   0   4   0   0   0   0   0   0   0   1   3   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   3   0   0   0   0   1   0   0   0   0   0   1   0   0   0   0   0   1   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0  44   0   0   0   0   0   5   0   0   0   0   0   0   0   1   4   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   1   0   0   0   1  13   0   0   0   0   0   0   1   0   0   0   1   0   0   0   0   0   4   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   4   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   3   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   3   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0  44   0   0   0   0   0   5   0   0   0   0   0   0   0   1   3   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0  12   0   0   0   0   1   0   1   0   0   0   1   0   0   0   0   0   4   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0  18   0   0   0   0   0   1   0   0   0   0   0   0   0   2   2   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0  41   0   0   0   0   1   0   1   0   0   0   0   0   0   0   0   0   4   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0  33   0   0   0   0   0   6   0   0   0   0   0   0   0   1   5   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   6   0   0   0   0   1   0   1   0   0   0   1   0   0   0   0   0   4   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   2   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0  18   0   0   0   0   0   5   0   0   0   0   0   0   0   1   2   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0  17   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   2   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   2   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0  18   0   0   0   0   0   3   0   0   0   0   0   0   0   1   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   3   0   0   0   0   1   0   1   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   2   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0  42   0   0   0   0   0   7   0   0   0   0   0   0   0   1   5   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   1   6   0   0   0   0   1   0   1   0   0   0   1   0   0   0   0   0   6   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0  31   0   0   0   0   0   5   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1  28   0   0   0   0   0   0   1   0   0   0   1   0   0   0   0   0   5   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0  29   0   0   0   0   0   2   0   0   0   0   0   0   0   1   4   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   5   0   0   0   0   1   0   0   0   0   0   1   0   0   0   0   0   3   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0  17   0   0   0   0   0   3   0   0   0   0   0   0   0   1   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   3   0   0   0   0   1   0   1   0   0   0   0   0   0   0   0   0   2   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0  45   0   0   0   0   0   6   0   0   0   0   0   0   0   1   5   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   1  10   0   0   0   0   0   0   1   0   0   0   1   0   0   0   0   0   7   0   0   0   0   0   0   1
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+
+=== 6. 20 Random Examples ===
+
+--- Example 1 ---
+Pred: Policy: Unrecognized Clauses
+True: Term of Confidentiality (Duration)
+Text: <No aligned text>...
+
+--- Example 2 ---
+Pred: Definition of Confidential Information
+True: Exclusions from Confidentiality (Carve-Outs)
+Text: EX-99.(D)(2) 9 d72355dex99d2.htm EX-99.(D)(2) Exhibit (d)(2) LOGO MUTUAL NON-DISCLOSURE AGREEMENT This Mutual Non-Disclosure Agreement (“Agreement”) between Aerohive Networks, Inc., on behalf of itsel...
+
+--- Example 3 ---
+Pred: Exclusions from Confidentiality (Carve-Outs)
+True: Exclusions from Confidentiality (Carve-Outs)
+Text: EX-99.15 2 exhibit-ndaexecutionversion.htm EXECUTION VERSION NON-DISCLOSURE AND CONFIDENTIALITY AGREEMENT THIS NON-DISCLOSURE AND CONFIDENTIALITY AGREEMENT (this “Agreement”) is made effective as of F...
+
+--- Example 4 ---
+Pred: Term of Confidentiality (Duration)
+True: Handling of Affiliates
+Text: EX-99.(D)(2) 11 dex99d2.htm MUTUAL NON-DISCLOSURE AGREEMENT EXHIBIT 99(d)(2) MUTUAL NON-DISCLOSURE AGREEMENT This Non-Disclosure Agreement (“Agreement”) is effective as of April 2, 2010 (“Effective Da...
+
+--- Example 5 ---
+Pred: Policy: Unrecognized Clauses
+True: Injunctive Relief
+Text: <No aligned text>...
+
+--- Example 6 ---
+Pred: Definition of Confidential Information
+True: Injunctive Relief
+Text: EX-99.D.4 13 w01967iexv99wdw4.htm EXHIBIT (D)(4) DATAKEY, INC. MUTUAL NONDISCLOSURE AGREEMENT EFFECTIVE DATE: August 3, 2004 PARTIES: SafeNet, Inc (the “Company”) 4690 Millennium Drive Belcamp, MD 210...
+
+--- Example 7 ---
+Pred: Return or Destruction of Information
+True: Non-Solicitation
+Text: EX-99.(D)(2) 10 d476767dex99d2.htm NON-DISCLOSURE AGREEMENT Exhibit (d)(2) October 15, 2012 In connection with our mutual consideration of a possible business transaction (the “Potential Transaction”)...
+
+--- Example 8 ---
+Pred: Definition of Confidential Information
+True: Governing Law & Jurisdiction
+Text: EX-99.(E)(10) 3 d473134dex99e10.htm CONFIDENTIALITY AGREEMENT Exhibit(e)(10) December 17, 2012 Allergan, Inc. 2525 Dupont Drive Irvine, CA 92612-1599 Attention: David M. Lawrence Re: Confidentiality A...
+
+--- Example 9 ---
+Pred: Term of Confidentiality (Duration)
+True: Permitted Use (Purpose)
+Text: EX-99.(D)(2) 11 dex99d2.htm MUTUAL NON-DISCLOSURE AGREEMENT EXHIBIT 99(d)(2) MUTUAL NON-DISCLOSURE AGREEMENT This Non-Disclosure Agreement (“Agreement”) is effective as of April 2, 2010 (“Effective Da...
+
+--- Example 10 ---
+Pred: Definition of Confidential Information
+True: Exclusions from Confidentiality (Carve-Outs)
+Text: EX-99.(D)(4) 12 dex99d4.htm CONFIDENTIALITY AGREEMENT Exhibit (d)(4) LOGO LOGO CONFIDENTIALITY AGREEMENT Wachovia Capital Markets, LLC (“Wachovia”) has been retained by American Land Lease, Inc. (toge...
+
+--- Example 11 ---
+Pred: Definition of Confidential Information
+True: Definition of Confidential Information
+Text: EX-99.(D)(4) 10 a2227537zex-99_d4.htm EX-99.(D)(4) Exhibit (d)(4) NON-DISCLOSURE AGREEMENT This Agreement is made and entered into as of 16 December 2015 between VTech Holdings Limited of 23/F, Tai Pi...
+
+--- Example 12 ---
+Pred: Policy: Unrecognized Clauses
+True: Governing Law & Jurisdiction
+Text: <No aligned text>...
+
+--- Example 13 ---
+Pred: Definition of Confidential Information
+True: Definition of Confidential Information
+Text: EX-99.(D)(10) 9 dex99d10.htm CONFIDENTIALITY AGREEMENT Exhibit (d)(10) CONFIDENTIALITY AGREEMENT In connection with the consideration of a possible negotiated transaction between each of the parties t...
+
+--- Example 14 ---
+Pred: Definition of Confidential Information
+True: Governing Law & Jurisdiction
+Text: EX-99.(D)(3)(I) 9 dex99d3i.htm CONFIDENTIALITY AGREEMENT, DATED MARCH 15, 2007 Exhibit (d)(3)(i) LOGO March 15, 2007 Mr. Thomas Hook President and CEO Greatbatch, Inc. 9645 Wehrle Drive Clarence, NY 1...
+
+--- Example 15 ---
+Pred: Policy: Unrecognized Clauses
+True: Intellectual Property
+Text: <No aligned text>...
+
+--- Example 16 ---
+Pred: Definition of Confidential Information
+True: Governing Law & Jurisdiction
+Text: EX-99.(D)(2) 8 d875156dex99d2.htm EXHIBIT (D)(2) Exhibit (d)(2) CONFIDENTIALITY AGREEMENT THIS CONFIDENTIALITY AGREEMENT (“Agreement”) is being entered into as of November 26, 2014 between E2open, Inc...
+
+--- Example 17 ---
+Pred: Exclusions from Confidentiality (Carve-Outs)
+True: Injunctive Relief
+Text: EX-99.15 2 exhibit-ndaexecutionversion.htm EXECUTION VERSION NON-DISCLOSURE AND CONFIDENTIALITY AGREEMENT THIS NON-DISCLOSURE AND CONFIDENTIALITY AGREEMENT (this “Agreement”) is made effective as of F...
+
+--- Example 18 ---
+Pred: Exclusions from Confidentiality (Carve-Outs)
+True: Cleansing Provision
+Text: EX-99.15 2 exhibit-ndaexecutionversion.htm EXECUTION VERSION NON-DISCLOSURE AND CONFIDENTIALITY AGREEMENT THIS NON-DISCLOSURE AND CONFIDENTIALITY AGREEMENT (this “Agreement”) is made effective as of F...
+
+--- Example 19 ---
+Pred: Term of Confidentiality (Duration)
+True: Definition of Confidential Information
+Text: EX-99.(D)(4) 8 dex99d4.htm CONFIDENTIALITY AGREEMENT Exhibit (d)(4) CONFIDENTIALITY AGREEMENT THIS CONFIDENTIALITY AGREEMENT (“Agreement”) is being entered into as of November 19, 2009, between Diedri...
+
+--- Example 20 ---
+Pred: Return or Destruction of Information
+True: Term of Confidentiality (Duration)
+Text: EX-99.(D)(2) 10 d476767dex99d2.htm NON-DISCLOSURE AGREEMENT Exhibit (d)(2) October 15, 2012 In connection with our mutual consideration of a possible business transaction (the “Potential Transaction”)...

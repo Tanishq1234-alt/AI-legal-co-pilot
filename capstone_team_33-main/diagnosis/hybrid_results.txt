@@ -1,0 +1,56 @@
+Running Hybrid Strategies Evaluation...
+
+========================================
+Strategy: keyword_first
+Accuracy: 0.2541
+Macro F1: 0.1409
+
+Per-class F1:
+  Definition of Confidential Information: 0.2100
+  Exclusions from Confidentiality (Carve-Outs): 0.1606
+  Governing Law & Jurisdiction: 0.4250
+  Handling of Affiliates: 0.1412
+  Non-Competition: 0.0000
+  Non-Solicitation: 0.1622
+  Permitted Use (Purpose): 0.2412
+  ** Policy: Unrecognized Clauses: 0.0187 **
+  Return or Destruction of Information: 0.7030
+  Standard Boilerplate: 0.0426
+  Term of Confidentiality (Duration): 0.2917
+
+========================================
+Strategy: chroma_first
+Accuracy: 0.3812
+Macro F1: 0.1661
+
+Per-class F1:
+  Definition of Confidential Information: 0.4873
+  Exclusions from Confidentiality (Carve-Outs): 0.3459
+  Governing Law & Jurisdiction: 0.7703
+  Handling of Affiliates: 0.2716
+  Non-Competition: 0.5000
+  Non-Solicitation: 0.5763
+  Permitted Use (Purpose): 0.1136
+  ** Policy: Unrecognized Clauses: 0.0187 **
+  Return or Destruction of Information: 0.7342
+  Standard Boilerplate: 0.0741
+  Term of Confidentiality (Duration): 0.5938
+
+========================================
+Strategy: agreement
+Tie-Break Rule: If Keyword says 'Unrecognized', use it. Else use ChromaDB.
+Accuracy: 0.3888
+Macro F1: 0.1725
+
+Per-class F1:
+  Definition of Confidential Information: 0.4871
+  Exclusions from Confidentiality (Carve-Outs): 0.3220
+  Governing Law & Jurisdiction: 0.7324
+  Handling of Affiliates: 0.2532
+  Non-Competition: 0.5000
+  Non-Solicitation: 0.5385
+  Permitted Use (Purpose): 0.0930
+  ** Policy: Unrecognized Clauses: 0.1773 **
+  Return or Destruction of Information: 0.7436
+  Standard Boilerplate: 0.0377
+  Term of Confidentiality (Duration): 0.5989

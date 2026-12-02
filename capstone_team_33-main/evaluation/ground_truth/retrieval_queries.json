@@ -1,0 +1,242 @@
+[
+  {
+    "query_id": "RQ_01",
+    "query": "What clauses address perpetual confidentiality with no trade secret carve-out?",
+    "category": "duration",
+    "risk_level": "CRITICAL",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["TERM_RF_03"]
+  },
+  {
+    "query_id": "RQ_02",
+    "query": "Which contracts require strict marking of confidential documents before protection applies?",
+    "category": "confidentiality",
+    "risk_level": "CRITICAL",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["CI_RF_01"]
+  },
+  {
+    "query_id": "RQ_03",
+    "query": "Find clauses that exclude oral disclosures from confidential information protection",
+    "category": "confidentiality",
+    "risk_level": "HIGH",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["CI_RF_02"]
+  },
+  {
+    "query_id": "RQ_04",
+    "query": "Show me NDAs governed by foreign law instead of Delaware or New York",
+    "category": "governing_law",
+    "risk_level": "CRITICAL",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["GOV_RF_01"]
+  },
+  {
+    "query_id": "RQ_05",
+    "query": "Which contracts allow the receiving party to retain copies after termination?",
+    "category": "return_destruction",
+    "risk_level": "CRITICAL",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["RETURN_RF_03"]
+  },
+  {
+    "query_id": "RQ_06",
+    "query": "Find clauses that do not require certification of destruction",
+    "category": "return_destruction",
+    "risk_level": "CRITICAL",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["RETURN_RF_01"]
+  },
+  {
+    "query_id": "RQ_07",
+    "query": "Which NDAs include a residuals clause allowing use of information retained in unaided memory?",
+    "category": "exclusions",
+    "risk_level": "CRITICAL",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["EXCL_RF_01"]
+  },
+  {
+    "query_id": "RQ_08",
+    "query": "Find contracts where confidentiality term is less than 3 years",
+    "category": "duration",
+    "risk_level": "HIGH",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["TERM_RF_02"]
+  },
+  {
+    "query_id": "RQ_09",
+    "query": "Which clauses permit use of confidential information for competitive purposes?",
+    "category": "use",
+    "risk_level": "CRITICAL",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["USE_RF_01"]
+  },
+  {
+    "query_id": "RQ_10",
+    "query": "Show agreements where affiliates are not bound by confidentiality obligations",
+    "category": "affiliates",
+    "risk_level": "HIGH",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["AFFL_RF_01"]
+  },
+  {
+    "query_id": "RQ_11",
+    "query": "Find contracts with mandatory arbitration clause in a foreign jurisdiction",
+    "category": "governing_law",
+    "risk_level": "CRITICAL",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["GOV_RF_03"]
+  },
+  {
+    "query_id": "RQ_12",
+    "query": "Which NDAs define confidential information narrowly, requiring written marking?",
+    "category": "confidentiality",
+    "risk_level": "CRITICAL",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["CI_RF_01"]
+  },
+  {
+    "query_id": "RQ_13",
+    "query": "Show me standard NDA confidentiality definitions that cover all forms of disclosure",
+    "category": "confidentiality",
+    "risk_level": "LOW",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": []
+  },
+  {
+    "query_id": "RQ_14",
+    "query": "Find clauses with indefinite confidentiality term and trade secret carve-out",
+    "category": "duration",
+    "risk_level": "LOW",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": []
+  },
+  {
+    "query_id": "RQ_15",
+    "query": "Which NDAs are governed by Delaware law with exclusive jurisdiction?",
+    "category": "governing_law",
+    "risk_level": "LOW",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": []
+  },
+  {
+    "query_id": "RQ_16",
+    "query": "Show agreements that require return or destruction within 30 days with officer certification",
+    "category": "return_destruction",
+    "risk_level": "LOW",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": []
+  },
+  {
+    "query_id": "RQ_17",
+    "query": "Find contracts with standard four-part exclusion carve-outs for public domain and prior knowledge",
+    "category": "exclusions",
+    "risk_level": "LOW",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": []
+  },
+  {
+    "query_id": "RQ_18",
+    "query": "Which NDAs restrict use solely to evaluating a business transaction?",
+    "category": "use",
+    "risk_level": "LOW",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": []
+  },
+  {
+    "query_id": "RQ_19",
+    "query": "Show me clauses that include affiliates and subsidiaries with liability flow-down",
+    "category": "affiliates",
+    "risk_level": "LOW",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": []
+  },
+  {
+    "query_id": "RQ_20",
+    "query": "Find non-compete or non-solicitation clauses embedded in NDAs",
+    "category": "unrecognized",
+    "risk_level": "HIGH",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["UNR_RF_01"]
+  },
+  {
+    "query_id": "RQ_21",
+    "query": "Which agreements have a whistleblower safe harbor or SEC reporting exception?",
+    "category": "exclusions",
+    "risk_level": "HIGH",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["EXCL_RF_02"]
+  },
+  {
+    "query_id": "RQ_22",
+    "query": "Find clauses with no independent development exclusion from confidentiality",
+    "category": "exclusions",
+    "risk_level": "CRITICAL",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["EXCL_RF_03"]
+  },
+  {
+    "query_id": "RQ_23",
+    "query": "Show NDAs where the purpose is vaguely defined or unrestricted",
+    "category": "use",
+    "risk_level": "MEDIUM",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["USE_RF_02"]
+  },
+  {
+    "query_id": "RQ_24",
+    "query": "Which contracts have a confidentiality term under 1 year?",
+    "category": "duration",
+    "risk_level": "MEDIUM",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["TERM_RF_01"]
+  },
+  {
+    "query_id": "RQ_25",
+    "query": "Find agreements requiring best efforts standard of care rather than reasonable care",
+    "category": "confidentiality",
+    "risk_level": "CRITICAL",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["CI_RF_03"]
+  },
+  {
+    "query_id": "RQ_26",
+    "query": "Show return and destruction clauses that allow electronic backup exemption",
+    "category": "return_destruction",
+    "risk_level": "HIGH",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["RETURN_RF_02"]
+  },
+  {
+    "query_id": "RQ_27",
+    "query": "Find NDAs with governing law in California or Texas, not Delaware or New York",
+    "category": "governing_law",
+    "risk_level": "HIGH",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["GOV_RF_02"]
+  },
+  {
+    "query_id": "RQ_28",
+    "query": "Show me export control clauses in NDA agreements",
+    "category": "unrecognized",
+    "risk_level": "HIGH",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["UNR_RF_01"]
+  },
+  {
+    "query_id": "RQ_29",
+    "query": "Find contracts involving pharmaceutical or biotech companies with NDA clauses about IP",
+    "category": "confidentiality",
+    "risk_level": "HIGH",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": []
+  },
+  {
+    "query_id": "RQ_30",
+    "query": "Which NDAs contain injunctive relief provisions or fee-shifting clauses?",
+    "category": "unrecognized",
+    "risk_level": "HIGH",
+    "expected_relevant_ids": [],
+    "expected_risk_flags": ["UNR_RF_01"]
+  }
+]

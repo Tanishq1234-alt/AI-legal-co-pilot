@@ -1,0 +1,35 @@
+{
+  "benchmarks_full_set": {
+    "chroma_cat_acc": 0.3811944091486658,
+    "graph_risk_f1": 0.0,
+    "chroma_pb_acc": 0.0
+  },
+  "llm_only_200": {
+    "category_accuracy": 0.555,
+    "category_macro_f1": 0.4904889539923079,
+    "risk_4class_accuracy": 0.365,
+    "risk_4class_macro_f1": 0.14959016393442623,
+    "risk_binary_accuracy": 0.58,
+    "risk_binary_macro_f1": 0.38811188811188807,
+    "playbook_exact_accuracy": 0.04,
+    "category_level_playbook_accuracy": 0.07207207207207207
+  },
+  "legalagent_200": {
+    "category_accuracy": 0.385,
+    "category_macro_f1": 0.053995038590836264,
+    "risk_4class_accuracy": 0.365,
+    "risk_4class_macro_f1": 0.3111858045945601,
+    "risk_binary_accuracy": 0.51,
+    "risk_binary_macro_f1": 0.50995099509951,
+    "playbook_exact_accuracy": 0.315,
+    "category_level_playbook_accuracy": 0.35064935064935066
+  },
+  "bucket_counts": {
+    "both_correct": 0,
+    "la_correct_llm_wrong": 63,
+    "llm_correct_la_wrong": 8,
+    "both_wrong": 129,
+    "llm_error_wrong_category": 89,
+    "llm_error_correct_cat_wrong_playbook": 103
+  }
+}

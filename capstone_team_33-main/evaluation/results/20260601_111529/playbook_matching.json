@@ -1,0 +1,1057 @@
+{
+  "top1_match_accuracy": 0.1029,
+  "top3_match_accuracy": 0.249,
+  "red_flag_correctness": 0.08,
+  "position_type_accuracy": 0.5473,
+  "total_evaluated": 787,
+  "top1_correct": 81,
+  "top3_correct": 196,
+  "rf_total": 450,
+  "rf_correct": 36,
+  "num_contracts": 74,
+  "category_breakdown": {
+    "Definition of Confidential Information": {
+      "top1_accuracy": 0.2368,
+      "top3_accuracy": 0.5395,
+      "total": 76
+    },
+    "Permitted Use (Purpose)": {
+      "top1_accuracy": 0.0556,
+      "top3_accuracy": 0.0556,
+      "total": 72
+    },
+    "Exclusions from Confidentiality (Carve-Outs)": {
+      "top1_accuracy": 0.0694,
+      "top3_accuracy": 0.125,
+      "total": 72
+    },
+    "Term of Confidentiality (Duration)": {
+      "top1_accuracy": 0.1392,
+      "top3_accuracy": 0.443,
+      "total": 79
+    },
+    "Return or Destruction of Information": {
+      "top1_accuracy": 0.1507,
+      "top3_accuracy": 0.3699,
+      "total": 73
+    },
+    "Governing Law & Jurisdiction": {
+      "top1_accuracy": 0.3143,
+      "top3_accuracy": 0.5429,
+      "total": 70
+    },
+    "Handling of Affiliates": {
+      "top1_accuracy": 0.0517,
+      "top3_accuracy": 0.1207,
+      "total": 58
+    },
+    "Attorney-Client Privilege": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 2
+    },
+    "Injunctive Relief": {
+      "top1_accuracy": 0.0444,
+      "top3_accuracy": 0.2,
+      "total": 45
+    },
+    "Export Controls": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 3
+    },
+    "Three-Party Structure": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Compelled Disclosure": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0217,
+      "total": 46
+    },
+    "Equitable Relief": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 6
+    },
+    "Insider Trading": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 4
+    },
+    "Cleansing Provision": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Standstill": {
+      "top1_accuracy": 0.0345,
+      "top3_accuracy": 0.1379,
+      "total": 29
+    },
+    "Non-Solicitation": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.2333,
+      "total": 30
+    },
+    "Compliance with Securities Laws": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 2
+    },
+    "Attorneys' Fees": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 3
+    },
+    "Disclaimer and No License": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Independent Development": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 2
+    },
+    "No Obligation to Proceed": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 2
+    },
+    "Standard Boilerplate": {
+      "top1_accuracy": 0.087,
+      "top3_accuracy": 0.2174,
+      "total": 46
+    },
+    "Oral Disclosure Marking": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 2
+    },
+    "Non-Solicit / Non-Divert": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Trading Provision": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Superior Proposal / Merger Integration": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "No Grant of Rights": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 2
+    },
+    "Feedback": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Export Compliance": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Indemnification": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 3
+    },
+    "Antitrust / Debt Trees": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Securities Law / Insider Trading": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Mutual Rights": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Dispute Resolution": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 6
+    },
+    "Preservation of Disputes": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 1.0,
+      "total": 1
+    },
+    "Marketing Restrictions": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Title": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "No Obligation of Disclosure": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Conflict Waiver": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Click Through Agreements": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Mutuality": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Non-Disclosure of Discussions": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 2
+    },
+    "Standstill / Exclusivity": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Non-Circumvention": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Specific Performance": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 1.0,
+      "total": 1
+    },
+    "Non-solicitation": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "NBC Universal Exclusion": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Disclaimer": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "No License": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.5,
+      "total": 2
+    },
+    "Co-Bidders & Financing": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 1.0,
+      "total": 1
+    },
+    "Legal Expenses": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Non-Publicity": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Residuals": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Trading Limitations": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Standstill & Non-Solicit": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Compliance with Laws": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Prevailing Party Fees": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Employment Terms and Duties": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Compensation": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Facilities and Expenses": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Vacations and Holidays": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Termination": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Export Restrictions": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Intellectual Property": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Revenue Share / Exclusivity": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Teaming / Non-Compete": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Oral Disclosure Procedure": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Privilege / Common Interest": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Publicity": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Common Interest / Privilege": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Financing Restrictions": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "Non-Competition": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 2
+    },
+    "Consideration/Severance": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    },
+    "For Cause Definition": {
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0,
+      "total": 1
+    }
+  },
+  "per_contract_results": [
+    {
+      "contract_id": "031470434423a8c40105a4b404ced88b",
+      "num_clauses": 12,
+      "top1_correct": 2,
+      "top3_correct": 3,
+      "total": 12,
+      "top1_accuracy": 0.16666666666666666,
+      "top3_accuracy": 0.25
+    },
+    {
+      "contract_id": "084e6947bd0c4e5e287e6fa0a71b53bf",
+      "num_clauses": 11,
+      "top1_correct": 1,
+      "top3_correct": 3,
+      "total": 11,
+      "top1_accuracy": 0.09090909090909091,
+      "top3_accuracy": 0.2727272727272727
+    },
+    {
+      "contract_id": "0859334b76224ff82c1312ae7b2b5da1",
+      "num_clauses": 10,
+      "top1_correct": 3,
+      "top3_correct": 4,
+      "total": 10,
+      "top1_accuracy": 0.3,
+      "top3_accuracy": 0.4
+    },
+    {
+      "contract_id": "08dca3b236c9f5b6b03b3e546e4daeda",
+      "num_clauses": 17,
+      "top1_correct": 0,
+      "top3_correct": 1,
+      "total": 17,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.058823529411764705
+    },
+    {
+      "contract_id": "0a42e159b33ed521c4157d8babfaf3c1",
+      "num_clauses": 10,
+      "top1_correct": 1,
+      "top3_correct": 3,
+      "total": 10,
+      "top1_accuracy": 0.1,
+      "top3_accuracy": 0.3
+    },
+    {
+      "contract_id": "12bfa941d21dca1f147cca6423c4e80a",
+      "num_clauses": 12,
+      "top1_correct": 1,
+      "top3_correct": 3,
+      "total": 12,
+      "top1_accuracy": 0.08333333333333333,
+      "top3_accuracy": 0.25
+    },
+    {
+      "contract_id": "130c8ecc159401fc5c83d56200848a29",
+      "num_clauses": 11,
+      "top1_correct": 1,
+      "top3_correct": 2,
+      "total": 11,
+      "top1_accuracy": 0.09090909090909091,
+      "top3_accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "22a9ca6c51304892ecda7c2a7c247d45",
+      "num_clauses": 12,
+      "top1_correct": 0,
+      "top3_correct": 3,
+      "total": 12,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.25
+    },
+    {
+      "contract_id": "2385feca03476ca2bf9acca525a12a60",
+      "num_clauses": 7,
+      "top1_correct": 1,
+      "top3_correct": 2,
+      "total": 7,
+      "top1_accuracy": 0.14285714285714285,
+      "top3_accuracy": 0.2857142857142857
+    },
+    {
+      "contract_id": "25572e291f5db140343e873745a39561",
+      "num_clauses": 10,
+      "top1_correct": 1,
+      "top3_correct": 1,
+      "total": 10,
+      "top1_accuracy": 0.1,
+      "top3_accuracy": 0.1
+    },
+    {
+      "contract_id": "2880b467de68b29fae439ce40c07a82a",
+      "num_clauses": 11,
+      "top1_correct": 1,
+      "top3_correct": 4,
+      "total": 11,
+      "top1_accuracy": 0.09090909090909091,
+      "top3_accuracy": 0.36363636363636365
+    },
+    {
+      "contract_id": "2a5570f9e3da19693485209ccba614e7",
+      "num_clauses": 11,
+      "top1_correct": 2,
+      "top3_correct": 3,
+      "total": 11,
+      "top1_accuracy": 0.18181818181818182,
+      "top3_accuracy": 0.2727272727272727
+    },
+    {
+      "contract_id": "2b5702dbae143d75275161125a65cf81",
+      "num_clauses": 11,
+      "top1_correct": 1,
+      "top3_correct": 4,
+      "total": 11,
+      "top1_accuracy": 0.09090909090909091,
+      "top3_accuracy": 0.36363636363636365
+    },
+    {
+      "contract_id": "2b72f7fc2e04f6f08a77d4162e3be3eb",
+      "num_clauses": 11,
+      "top1_correct": 0,
+      "top3_correct": 3,
+      "total": 11,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.2727272727272727
+    },
+    {
+      "contract_id": "2bf3498214fb0e9a3e83622600210881",
+      "num_clauses": 12,
+      "top1_correct": 1,
+      "top3_correct": 3,
+      "total": 12,
+      "top1_accuracy": 0.08333333333333333,
+      "top3_accuracy": 0.25
+    },
+    {
+      "contract_id": "33223e925bb4c8b95a2e9d71bd406c2d",
+      "num_clauses": 10,
+      "top1_correct": 0,
+      "top3_correct": 1,
+      "total": 10,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.1
+    },
+    {
+      "contract_id": "369515a9d77c4ae3f5ae876a051abf25",
+      "num_clauses": 10,
+      "top1_correct": 2,
+      "top3_correct": 4,
+      "total": 10,
+      "top1_accuracy": 0.2,
+      "top3_accuracy": 0.4
+    },
+    {
+      "contract_id": "3bb48ca7f08b32a2253232c5f825bee7",
+      "num_clauses": 9,
+      "top1_correct": 2,
+      "top3_correct": 4,
+      "total": 9,
+      "top1_accuracy": 0.2222222222222222,
+      "top3_accuracy": 0.4444444444444444
+    },
+    {
+      "contract_id": "41a5c23ade4478c4c34200f2088da140",
+      "num_clauses": 12,
+      "top1_correct": 3,
+      "top3_correct": 3,
+      "total": 12,
+      "top1_accuracy": 0.25,
+      "top3_accuracy": 0.25
+    },
+    {
+      "contract_id": "43568120ee0987b6dc67d4cf0f5b4802",
+      "num_clauses": 11,
+      "top1_correct": 2,
+      "top3_correct": 4,
+      "total": 11,
+      "top1_accuracy": 0.18181818181818182,
+      "top3_accuracy": 0.36363636363636365
+    },
+    {
+      "contract_id": "435fb4cdacfab964d3f243d3002a903b",
+      "num_clauses": 10,
+      "top1_correct": 2,
+      "top3_correct": 4,
+      "total": 10,
+      "top1_accuracy": 0.2,
+      "top3_accuracy": 0.4
+    },
+    {
+      "contract_id": "5180f107324abcab9d9ff81aee2db8d3",
+      "num_clauses": 10,
+      "top1_correct": 1,
+      "top3_correct": 1,
+      "total": 10,
+      "top1_accuracy": 0.1,
+      "top3_accuracy": 0.1
+    },
+    {
+      "contract_id": "53c8f90cfb5fb49177c9cb160e53f17b",
+      "num_clauses": 12,
+      "top1_correct": 1,
+      "top3_correct": 2,
+      "total": 12,
+      "top1_accuracy": 0.08333333333333333,
+      "top3_accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "5a67c4370c9b6da69651a2f80c7b7f8d",
+      "num_clauses": 10,
+      "top1_correct": 2,
+      "top3_correct": 3,
+      "total": 10,
+      "top1_accuracy": 0.2,
+      "top3_accuracy": 0.3
+    },
+    {
+      "contract_id": "5be1ea607c7763ae42c61e9fc0fa2ec1",
+      "num_clauses": 13,
+      "top1_correct": 2,
+      "top3_correct": 5,
+      "total": 13,
+      "top1_accuracy": 0.15384615384615385,
+      "top3_accuracy": 0.38461538461538464
+    },
+    {
+      "contract_id": "5e8ed1b309f6e268d9de11adc29def6f",
+      "num_clauses": 13,
+      "top1_correct": 2,
+      "top3_correct": 5,
+      "total": 13,
+      "top1_accuracy": 0.15384615384615385,
+      "top3_accuracy": 0.38461538461538464
+    },
+    {
+      "contract_id": "5f2b220f4f74e073b05e2e27aa9dec6e",
+      "num_clauses": 8,
+      "top1_correct": 1,
+      "top3_correct": 1,
+      "total": 8,
+      "top1_accuracy": 0.125,
+      "top3_accuracy": 0.125
+    },
+    {
+      "contract_id": "5f542bf5a9d00298d7743fd2acbcbfd5",
+      "num_clauses": 15,
+      "top1_correct": 1,
+      "top3_correct": 2,
+      "total": 15,
+      "top1_accuracy": 0.06666666666666667,
+      "top3_accuracy": 0.13333333333333333
+    },
+    {
+      "contract_id": "6211e890a4e0b485e2aea5650bbcc8c1",
+      "num_clauses": 10,
+      "top1_correct": 1,
+      "top3_correct": 2,
+      "total": 10,
+      "top1_accuracy": 0.1,
+      "top3_accuracy": 0.2
+    },
+    {
+      "contract_id": "64abe3bf110e45ead01aad142e549a45",
+      "num_clauses": 12,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "total": 12,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0
+    },
+    {
+      "contract_id": "681252beafbf669feb208e4ccff38764",
+      "num_clauses": 9,
+      "top1_correct": 2,
+      "top3_correct": 4,
+      "total": 9,
+      "top1_accuracy": 0.2222222222222222,
+      "top3_accuracy": 0.4444444444444444
+    },
+    {
+      "contract_id": "7104ac1e62f026d1659baf8edb59cef2",
+      "num_clauses": 10,
+      "top1_correct": 1,
+      "top3_correct": 4,
+      "total": 10,
+      "top1_accuracy": 0.1,
+      "top3_accuracy": 0.4
+    },
+    {
+      "contract_id": "715f780df436bd9bf4cd8d0883087bf5",
+      "num_clauses": 8,
+      "top1_correct": 0,
+      "top3_correct": 4,
+      "total": 8,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.5
+    },
+    {
+      "contract_id": "72426f719218c2a13bc8691caf566f5c",
+      "num_clauses": 10,
+      "top1_correct": 1,
+      "top3_correct": 1,
+      "total": 10,
+      "top1_accuracy": 0.1,
+      "top3_accuracy": 0.1
+    },
+    {
+      "contract_id": "72e7636fdccbfe8eea79c281f2e7a060",
+      "num_clauses": 11,
+      "top1_correct": 0,
+      "top3_correct": 2,
+      "total": 11,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "7aaea789c153895efa4dc2cdb239bf7c",
+      "num_clauses": 15,
+      "top1_correct": 2,
+      "top3_correct": 4,
+      "total": 15,
+      "top1_accuracy": 0.13333333333333333,
+      "top3_accuracy": 0.26666666666666666
+    },
+    {
+      "contract_id": "7d0609e79512805f21a1c96ed751dd56",
+      "num_clauses": 12,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "total": 12,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0
+    },
+    {
+      "contract_id": "9436bf2d6f219936711abf8357a054aa",
+      "num_clauses": 10,
+      "top1_correct": 1,
+      "top3_correct": 4,
+      "total": 10,
+      "top1_accuracy": 0.1,
+      "top3_accuracy": 0.4
+    },
+    {
+      "contract_id": "95370d54d5db8e7251c009be1a7b2f24",
+      "num_clauses": 10,
+      "top1_correct": 2,
+      "top3_correct": 3,
+      "total": 10,
+      "top1_accuracy": 0.2,
+      "top3_accuracy": 0.3
+    },
+    {
+      "contract_id": "96e343b9123175bd6625537e27275ee0",
+      "num_clauses": 11,
+      "top1_correct": 4,
+      "top3_correct": 9,
+      "total": 11,
+      "top1_accuracy": 0.36363636363636365,
+      "top3_accuracy": 0.8181818181818182
+    },
+    {
+      "contract_id": "99dcd3ce09b66f2e227179775677cca5",
+      "num_clauses": 11,
+      "top1_correct": 0,
+      "top3_correct": 2,
+      "total": 11,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "9c05001246961d7ebcaa6e1758c808e6",
+      "num_clauses": 9,
+      "top1_correct": 0,
+      "top3_correct": 2,
+      "total": 9,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.2222222222222222
+    },
+    {
+      "contract_id": "9d285b6ebdabec6eddf87be1a6a6beda",
+      "num_clauses": 12,
+      "top1_correct": 0,
+      "top3_correct": 2,
+      "total": 12,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "9d70181e77cf74279fb6712c569da104",
+      "num_clauses": 12,
+      "top1_correct": 1,
+      "top3_correct": 3,
+      "total": 12,
+      "top1_accuracy": 0.08333333333333333,
+      "top3_accuracy": 0.25
+    },
+    {
+      "contract_id": "a1c8a16acba29200a9bf1caeccfaac90",
+      "num_clauses": 12,
+      "top1_correct": 2,
+      "top3_correct": 3,
+      "total": 12,
+      "top1_accuracy": 0.16666666666666666,
+      "top3_accuracy": 0.25
+    },
+    {
+      "contract_id": "a4460113a76297d8670fa741a1cb2c46",
+      "num_clauses": 11,
+      "top1_correct": 0,
+      "top3_correct": 4,
+      "total": 11,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.36363636363636365
+    },
+    {
+      "contract_id": "a4ceaa00f2078f5350e3b11ea4108ac9",
+      "num_clauses": 12,
+      "top1_correct": 2,
+      "top3_correct": 2,
+      "total": 12,
+      "top1_accuracy": 0.16666666666666666,
+      "top3_accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "ad8867327f8202a3e4175eb9bf93970b",
+      "num_clauses": 10,
+      "top1_correct": 1,
+      "top3_correct": 3,
+      "total": 10,
+      "top1_accuracy": 0.1,
+      "top3_accuracy": 0.3
+    },
+    {
+      "contract_id": "af7e0fefad62fc589c126cd4cd44dbf3",
+      "num_clauses": 10,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "total": 10,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0
+    },
+    {
+      "contract_id": "b8cf042cf13ce2173e797cd66337312e",
+      "num_clauses": 12,
+      "top1_correct": 2,
+      "top3_correct": 4,
+      "total": 12,
+      "top1_accuracy": 0.16666666666666666,
+      "top3_accuracy": 0.3333333333333333
+    },
+    {
+      "contract_id": "b970c7aa92ceff20f116a49c87cbfda0",
+      "num_clauses": 8,
+      "top1_correct": 1,
+      "top3_correct": 2,
+      "total": 8,
+      "top1_accuracy": 0.125,
+      "top3_accuracy": 0.25
+    },
+    {
+      "contract_id": "ba91f088d45bf7314d395f06632193b0",
+      "num_clauses": 12,
+      "top1_correct": 0,
+      "top3_correct": 1,
+      "total": 12,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.08333333333333333
+    },
+    {
+      "contract_id": "c7871f8e79dca4e051a17b51a411dc98",
+      "num_clauses": 6,
+      "top1_correct": 1,
+      "top3_correct": 1,
+      "total": 6,
+      "top1_accuracy": 0.16666666666666666,
+      "top3_accuracy": 0.16666666666666666
+    },
+    {
+      "contract_id": "cce6a9643be4abacd213753c964ff747",
+      "num_clauses": 11,
+      "top1_correct": 2,
+      "top3_correct": 3,
+      "total": 11,
+      "top1_accuracy": 0.18181818181818182,
+      "top3_accuracy": 0.2727272727272727
+    },
+    {
+      "contract_id": "d022d8bf8c1c63e1e018ce081404b552",
+      "num_clauses": 11,
+      "top1_correct": 1,
+      "top3_correct": 3,
+      "total": 11,
+      "top1_accuracy": 0.09090909090909091,
+      "top3_accuracy": 0.2727272727272727
+    },
+    {
+      "contract_id": "d1c8c8d7aa29dfe5534ba84e1c57a60b",
+      "num_clauses": 10,
+      "top1_correct": 0,
+      "top3_correct": 0,
+      "total": 10,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.0
+    },
+    {
+      "contract_id": "d4566b17b742d10442e98756b95a2730",
+      "num_clauses": 11,
+      "top1_correct": 0,
+      "top3_correct": 2,
+      "total": 11,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "d6f15390ac99f5de8ef919d8df8e5412",
+      "num_clauses": 10,
+      "top1_correct": 1,
+      "top3_correct": 3,
+      "total": 10,
+      "top1_accuracy": 0.1,
+      "top3_accuracy": 0.3
+    },
+    {
+      "contract_id": "da530a36ab5feb39180e93a73618facd",
+      "num_clauses": 9,
+      "top1_correct": 0,
+      "top3_correct": 3,
+      "total": 9,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.3333333333333333
+    },
+    {
+      "contract_id": "da6a4e9e5efb25bf1c0caacc891678a7",
+      "num_clauses": 9,
+      "top1_correct": 0,
+      "top3_correct": 1,
+      "total": 9,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.1111111111111111
+    },
+    {
+      "contract_id": "def3a7beaafe33a4cac8bf9e5bcd3273",
+      "num_clauses": 12,
+      "top1_correct": 1,
+      "top3_correct": 4,
+      "total": 12,
+      "top1_accuracy": 0.08333333333333333,
+      "top3_accuracy": 0.3333333333333333
+    },
+    {
+      "contract_id": "e22152ac3ddc7cd28500eb43f77c022a",
+      "num_clauses": 12,
+      "top1_correct": 1,
+      "top3_correct": 3,
+      "total": 12,
+      "top1_accuracy": 0.08333333333333333,
+      "top3_accuracy": 0.25
+    },
+    {
+      "contract_id": "e472889a99ad47b452af0b812684d2a5",
+      "num_clauses": 9,
+      "top1_correct": 2,
+      "top3_correct": 3,
+      "total": 9,
+      "top1_accuracy": 0.2222222222222222,
+      "top3_accuracy": 0.3333333333333333
+    },
+    {
+      "contract_id": "e90afd0c36ad8ce86d62ef0cbe75cde3",
+      "num_clauses": 12,
+      "top1_correct": 1,
+      "top3_correct": 3,
+      "total": 12,
+      "top1_accuracy": 0.08333333333333333,
+      "top3_accuracy": 0.25
+    },
+    {
+      "contract_id": "e9b2c9a0186676cb78d90d4453ebe499",
+      "num_clauses": 11,
+      "top1_correct": 2,
+      "top3_correct": 4,
+      "total": 11,
+      "top1_accuracy": 0.18181818181818182,
+      "top3_accuracy": 0.36363636363636365
+    },
+    {
+      "contract_id": "eb5eb1e0ff77ed33061c4e44b6a2cfc9",
+      "num_clauses": 10,
+      "top1_correct": 0,
+      "top3_correct": 1,
+      "total": 10,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.1
+    },
+    {
+      "contract_id": "ed628279ee4b76e83bacb17d0af2b28f",
+      "num_clauses": 11,
+      "top1_correct": 0,
+      "top3_correct": 2,
+      "total": 11,
+      "top1_accuracy": 0.0,
+      "top3_accuracy": 0.18181818181818182
+    },
+    {
+      "contract_id": "f1ba8bc31a7fd820dc8b7dde3267f2e3",
+      "num_clauses": 9,
+      "top1_correct": 2,
+      "top3_correct": 3,
+      "total": 9,
+      "top1_accuracy": 0.2222222222222222,
+      "top3_accuracy": 0.3333333333333333
+    },
+    {
+      "contract_id": "f22b2621219fa5721dd79d71196bae22",
+      "num_clauses": 9,
+      "top1_correct": 1,
+      "top3_correct": 2,
+      "total": 9,
+      "top1_accuracy": 0.1111111111111111,
+      "top3_accuracy": 0.2222222222222222
+    },
+    {
+      "contract_id": "f4c39490e63ee60b91f354c6b00a413b",
+      "num_clauses": 11,
+      "top1_correct": 1,
+      "top3_correct": 3,
+      "total": 11,
+      "top1_accuracy": 0.09090909090909091,
+      "top3_accuracy": 0.2727272727272727
+    },
+    {
+      "contract_id": "f4dac00c09a763dfb4acd109e1731690",
+      "num_clauses": 9,
+      "top1_correct": 1,
+      "top3_correct": 2,
+      "total": 9,
+      "top1_accuracy": 0.1111111111111111,
+      "top3_accuracy": 0.2222222222222222
+    },
+    {
+      "contract_id": "f7874fb1b1650af90316fe514bbbccd3",
+      "num_clauses": 11,
+      "top1_correct": 1,
+      "top3_correct": 1,
+      "total": 11,
+      "top1_accuracy": 0.09090909090909091,
+      "top3_accuracy": 0.09090909090909091
+    },
+    {
+      "contract_id": "f8cd75f1f7cd340f6cdaefcad8480fce",
+      "num_clauses": 6,
+      "top1_correct": 2,
+      "top3_correct": 2,
+      "total": 6,
+      "top1_accuracy": 0.3333333333333333,
+      "top3_accuracy": 0.3333333333333333
+    },
+    {
+      "contract_id": "f9b58bc2953d789ffbd98878be20199d",
+      "num_clauses": 8,
+      "top1_correct": 1,
+      "top3_correct": 1,
+      "total": 8,
+      "top1_accuracy": 0.125,
+      "top3_accuracy": 0.125
+    }
+  ]
+}

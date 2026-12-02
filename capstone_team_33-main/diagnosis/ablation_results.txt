@@ -1,0 +1,82 @@
+Running Ablation Study...
+
+========================================
+Strategy: keyword
+Accuracy: 0.2846
+Macro F1: 0.2079
+Precision: 0.2298
+Recall: 0.2398
+
+Per-class F1:
+  Definition of Confidential Information: 0.1778
+  Exclusions from Confidentiality (Carve-Outs): 0.1284
+  Governing Law & Jurisdiction: 0.6065
+  Handling of Affiliates: 0.1053
+  Non-Competition: 0.0000
+  Non-Solicitation: 0.0000
+  Permitted Use (Purpose): 0.0583
+  Policy: Unrecognized Clauses: 0.2719
+  Return or Destruction of Information: 0.6179
+  Standard Boilerplate: 0.0000
+  Term of Confidentiality (Duration): 0.3209
+
+Top 5 Misclassifications (True -> Pred):
+  Policy: Unrecognized Clauses -> Term of Confidentiality (Duration): 57
+  Definition of Confidential Information -> Term of Confidentiality (Duration): 46
+  Policy: Unrecognized Clauses -> Definition of Confidential Information: 38
+  Permitted Use (Purpose) -> Definition of Confidential Information: 30
+  Return or Destruction of Information -> Term of Confidentiality (Duration): 29
+
+========================================
+Strategy: chromadb
+Accuracy: 0.3812
+Macro F1: 0.1661
+Precision: 0.1910
+Recall: 0.1819
+
+Per-class F1:
+  Definition of Confidential Information: 0.4873
+  Exclusions from Confidentiality (Carve-Outs): 0.3459
+  Governing Law & Jurisdiction: 0.7703
+  Handling of Affiliates: 0.2716
+  Non-Competition: 0.5000
+  Non-Solicitation: 0.5763
+  Permitted Use (Purpose): 0.1136
+  Policy: Unrecognized Clauses: 0.0187
+  Return or Destruction of Information: 0.7342
+  Standard Boilerplate: 0.0741
+  Term of Confidentiality (Duration): 0.5938
+
+Top 5 Misclassifications (True -> Pred):
+  Permitted Use (Purpose) -> Definition of Confidential Information: 39
+  Policy: Unrecognized Clauses -> Injunctive Relief: 39
+  Policy: Unrecognized Clauses -> Compelled Disclosure: 38
+  Policy: Unrecognized Clauses -> Definition of Confidential Information: 30
+  Handling of Affiliates -> Definition of Confidential Information: 22
+
+========================================
+Strategy: combined
+Accuracy: 0.3812
+Macro F1: 0.1661
+Precision: 0.1910
+Recall: 0.1819
+
+Per-class F1:
+  Definition of Confidential Information: 0.4873
+  Exclusions from Confidentiality (Carve-Outs): 0.3459
+  Governing Law & Jurisdiction: 0.7703
+  Handling of Affiliates: 0.2716
+  Non-Competition: 0.5000
+  Non-Solicitation: 0.5763
+  Permitted Use (Purpose): 0.1136
+  Policy: Unrecognized Clauses: 0.0187
+  Return or Destruction of Information: 0.7342
+  Standard Boilerplate: 0.0741
+  Term of Confidentiality (Duration): 0.5938
+
+Top 5 Misclassifications (True -> Pred):
+  Permitted Use (Purpose) -> Definition of Confidential Information: 39
+  Policy: Unrecognized Clauses -> Injunctive Relief: 39
+  Policy: Unrecognized Clauses -> Compelled Disclosure: 38
+  Policy: Unrecognized Clauses -> Definition of Confidential Information: 30
+  Handling of Affiliates -> Definition of Confidential Information: 22
